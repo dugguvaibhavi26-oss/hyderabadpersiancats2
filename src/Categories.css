@@ -1,0 +1,149 @@
+/* Categories Master Page CSS */
+.categories-page {
+  font-family: 'Inter', system-ui, sans-serif;
+  padding-bottom: 80px;
+  background-color: #fff;
+}
+
+/* Tabs */
+.categories-tabs {
+  display: flex;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 10;
+}
+.categories-tab {
+  flex: 1;
+  text-align: center;
+  padding: 15px 0;
+  font-weight: 700;
+  color: #666;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+}
+.categories-tab.active {
+  color: #111;
+  border-bottom-color: #ff6b35;
+}
+
+.categories-section-title {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #111;
+  margin: 25px 20px 15px;
+}
+
+/* New Arrivals - 4 items */
+.cat-new-arrivals {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 0 20px;
+}
+.cna-card {
+  text-align: center;
+  text-decoration: none;
+  color: #333;
+}
+.cna-img {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 16px; /* soft rounded square */
+  overflow: hidden;
+  margin-bottom: 6px;
+  background: #f5f5f5;
+}
+.cna-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cna-text {
+  font-size: 0.75rem;
+  line-height: 1.2;
+}
+
+/* Food Essentials - 8 items, orange background */
+.cat-food-essentials {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 0 20px;
+}
+.cfe-card {
+  text-align: center;
+  text-decoration: none;
+  color: #333;
+}
+.cfe-img {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 6px;
+  background: #ffd699; /* soft orange/yellow */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+.cfe-img img {
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+  object-fit: contain;
+}
+.cfe-text {
+  font-size: 0.75rem;
+  line-height: 1.2;
+}
+
+/* Top Summer Picks - triangles */
+.cat-summer-picks {
+  display: flex;
+  gap: 15px;
+  padding: 0 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+.cat-summer-picks::-webkit-scrollbar {
+  display: none;
+}
+.csp-card {
+  flex: 0 0 110px;
+  scroll-snap-align: start;
+  text-align: center;
+  text-decoration: none;
+  color: #333;
+}
+.csp-img-container {
+  width: 100%;
+  aspect-ratio: 1;
+  position: relative;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.csp-bg-triangle {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60%;
+  background: #e6f0ff; /* light blue */
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  z-index: 1;
+}
+.csp-img-container img {
+  width: 80%;
+  height: auto;
+  z-index: 2;
+  position: relative;
+}
+.csp-text {
+  font-size: 0.75rem;
+  line-height: 1.2;
+}

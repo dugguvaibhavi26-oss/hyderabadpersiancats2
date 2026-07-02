@@ -1,0 +1,3554 @@
+/** Shopify CDN: Minification failed
+
+Line 1426:7 Unexpected "/"
+Line 1449:0 Unexpected "}"
+
+**/
+.wz-home-page .wz-mobile-searchbox.wz-hidden-desktop,
+.wizzy-search-results-rendered .wz-mobile-searchbox.wz-hidden-desktop,
+.wizzy-search-results-rendered .mob_top_search:not(.wz-search) {
+    display: none;
+}
+
+.wz-home-page .mob_home_header .wz-mobile-searchbox.wz-hidden-desktop,
+.wizzy-search-results-rendered #searchPageHeader,
+.wizzy-search-results-rendered #searchPageHeader .wz-mobile-searchbox.wz-hidden-desktop {
+    display: block !important;
+}
+
+.wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-body.facet-body-product_sub_category_custom .wizzy-facet-list .wizzy-facet-list-item .wizzy-facet-list-item-label .wizzy-facet-item-swatch.facet-visual-swatch {
+    display: none !important;
+}
+
+.wizzy-search-results-list .wizzy-result-product .PR_sale_bades {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background-color: #151515;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 4px 8px;
+    border-radius: 100px;
+    box-sizing: border-box;
+    border: none;
+    line-height: 15px;
+    z-index: 1;
+}
+
+.wizzy-search-results-list .wizzy-result-product .hw_fullprice span.hw_offs {
+    position: relative;
+    color: #ff6d1f;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 124.9%;
+    letter-spacing: -0.5px !important;
+    border-radius: 0;
+    background: none;
+    padding: 0;
+}
+
+.wizzy-search-results-wrapper .plp_left_side.desktop {
+    width: calc(25% - 15px);
+    position: sticky;
+    top: 210px;
+    height: calc(100vh - 210px);
+    overflow-y: auto;
+    border-right: 1px solid #dfdfdf;
+}
+
+.plp_left_side.desktop .wizzy-facet-list-item.active .wizzy-facet-list-item-label:after {
+    content: none;
+    background-image: none;
+}
+
+.wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item .wizzy-facet-list-item-label .wizzy-facet-list-item-checkbox {
+    display: none;
+}
+
+.wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-results .wizzy-search-results-list .wizzy-result-product {
+    width: calc(25% - 9px);
+    max-width: calc(25% - 9px);
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+/* .wizzy-recent-search-image-wrapper {
+  margin-left: 5px;
+}
+.wizzy-recent-search-image{
+  width: 28px;
+  height: 28px;
+  margin: auto 5px auto 0;
+  display: block;
+}
+.wz-recent-image span.wizzy-autocomplete-label {
+  width: calc(100% - 75px);
+} */
+.wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-results .wizzy-search-results-list {
+    column-gap: 12px;
+    row-gap: 60px;
+}
+
+.facet-block-product_veg_non_veg_custom {
+    /* display: none !important; */
+}
+
+.wizzy-facet-range-list-label {
+    display: flex;
+    gap: 5px;
+}
+
+.wizzy-facet-list-item-label.wizzy-range-has-only-to .wizzy-facet-range-list-label {
+    display: flex;
+    gap: 5px;
+}
+
+.wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-filters-close-btn {
+    right: 10px;
+    width: 22px;
+    height: 22px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' aria-hidden='true' focusable='false' role='presentation' class='icon icon-close' fill='none' viewBox='0 0 18 17'%3E%3Cpath d='M.865 15.978a.5.5 0 00.707.707l7.433-7.431 7.579 7.282a.501.501 0 00.846-.37.5.5 0 00-.153-.351L9.712 8.546l7.417-7.416a.5.5 0 10-.707-.708L8.991 7.853 1.413.573a.5.5 0 10-.693.72l7.563 7.268-7.418 7.417z' fill='currentColor'/%3E%3C/svg%3E");
+    z-index: 10000000;
+    cursor: pointer;
+}
+
+.wizzy-result-product .CL_deliveryInfo {
+    position: absolute;
+    bottom: -30px;
+}
+
+.wizzy-result-product .hw_product_box_img img {
+    padding-top: 0;
+}
+
+.wizzy-result-product button.clsVartAddToCart,
+.wizzy-result-product button.clsVartSoldOut {
+    border-radius: 8px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list li.autocomplete-item-head,
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products p.top-products-title {
+    color: #000;
+    margin-bottom: 8px;
+    text-transform: capitalize;
+    font-weight: 500;
+}
+
+.wizzy-grid-filters-box {
+    width: 100%;
+    background: white;
+    border: 2px solid #ff6d1f;
+}
+
+.wizzy-grid-filters-box .wizzy-facet-list-item-checkbox {
+    display: none !important;
+}
+
+.wizzy-grid-filters-box .wizzy-facet-list-item-count {
+    display: none !important;
+}
+
+.wizzy-grid-filters-box .wizzy-facet-list li {
+    border: 1px solid #ff6d1f;
+}
+
+.wizzy-search-results-rendered .plp_veg {
+    display: none;
+}
+
+.wizzy-search-results-rendered .product_veg_non_veg_custom .plp_veg {
+    display: flex !important;
+}
+
+.wizzy-search-results-rendered .product_veg_non_veg_custom .detailstop_txt {
+    display: none !important;
+}
+
+.wizzy-search-results-rendered .plp_toggle input {
+    display: none !important;
+}
+
+.wizzy-overlay-opened.wizzy-filters-overlay .wizzy-search-wrapper.has-facets-in-drawer.facets-drawer-on-right .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-filters-header {
+    /* transition: right 0.3s; */
+}
+
+.has-facets-in-drawer .wizzy-search-filters-left-wrapper {
+    /* transition: right 0.3s; */
+}
+
+.autocomplete-top-products-view-more {
+    padding: 0;
+}
+
+.wizzy-search-filters-drawer-button.sort .wizzy-search-sort-header {
+    display: none;
+}
+
+.wizzy-common-select-container .wizzy-common-select-options .wizzy-common-select-option:last-child {
+    border-bottom: none;
+}
+
+/* @media screen and (min-width: 769px) { */
+@media screen and (min-width: 768px) {
+    .wizzy-autocomplete-wrapper .wz-autocomplete-sugegstions-products-wrapper::-webkit-scrollbar {
+        width: 5px;
+        background: #cbcbcb;
+    }
+
+    .wizzy-autocomplete-wrapper .wz-autocomplete-sugegstions-products-wrapper::-webkit-scrollbar-thumb {
+        background: #000;
+        border-radius: 10px;
+        min-height: 50px;
+    }
+
+    .wizzy-autocomplete-wrapper .wz-autocomplete-sugegstions-products-wrapper::-webkit-scrollbar-track {
+        box-shadow: inset 0 0 5px #d9d9d9;
+        border-radius: 10px;
+    }
+
+    /* .wz-home-page .wizzy-autocomplete-wrapper {
+        top: 106.797px !important;
+        left: 140px !important;
+    } */
+
+    .wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-results .wizzy-search-results-list {
+        margin-bottom: 40px;
+    }
+
+    .wizzy-search-wrapper {
+        width: 100%;
+        max-width: 1240px;
+        margin: 0 auto;
+        padding: 0 15px;
+        z-index: 1;
+    }
+
+    .wizzy-overlay-opened.wizzy-filters-overlay .wizzy-search-wrapper {
+        z-index: 1000;
+    }
+
+    .wizzy-search-wrapper.has-left-facets .wizzy-search-results-wrapper .wizzy-search-results-container .wizzy-search-filters-top {
+        margin-top: 0;
+        width: 100%;
+    }
+
+    .wizzy-search-summary-container,
+    .wizzy-search-wrapper.has-left-facets .wizzy-search-summary-container {
+        padding: 20px 0;
+    }
+
+    .wz-filters-list-top-wrapper.fixedplp_top_rsidebar {
+        position: fixed;
+        top: 108px;
+        background: #fff;
+        z-index: 4;
+        width: 100%;
+        left: 0;
+        padding: 10px 12px 8px;
+        border-bottom: 1px solid #ddd;
+        /* display: flex;
+        gap: 10px; */
+    }
+
+    .wz-filters-list-top-wrapper.fixedplp_top_rsidebar .wz-filter-custom {
+        display: flex;
+        gap: 30px;
+        max-width: 1400px;
+        margin: 0 auto;
+        align-items: center;
+    }
+
+    .wz-filters-list-top-wrapper.fixedplp_top_rsidebar .wizzy-search-summary-container {
+        width: calc(25% - 15px);
+        padding-bottom: 0px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .wz-filters-list-top-wrapper.fixedplp_top_rsidebar.filter_menu_top {
+        top: 158px;
+    }
+
+    /* Autocomplete CSS */
+    .wz-autocomplete-sugegstions-products-wrapper {
+        max-width: 100%;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list li.autocomplete-item-head {
+        /* color: #ff6d1f; */
+        margin-bottom: 8px;
+        /* display: none; */
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products {
+        flex-wrap: nowrap;
+        overflow-x: scroll;
+        justify-content: flex-start;
+        width: 600px;
+        overflow-y: hidden;
+        flex-direction: row;
+        padding: 3px 10px 10px;
+        margin-top: 0;
+        scrollbar-width: thin;
+        scrollbar-color: #ccc transparent;
+        max-width: 100%;
+        overflow: auto;
+    }
+
+    /* .wizzy-autocomplete-wrapper {
+        border: 0.0625rem solid #a3a3a3 !important;
+        position: fixed !important;
+        max-height: 544px;
+        overflow-x: hidden !important;
+    } */
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products p.top-products-title {
+        /* color: #ff6d1f; */
+        /* display: none; */
+    }
+
+    /* Autocomplete CSS Ends */
+    .wizzy-sort-wrapper-in-filter {
+        padding-top: 15px;
+    }
+
+    .wizzy-filters-overlay {
+        overflow: hidden !important;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-search-filters-left-wrapper .wizzy-mobile-filter-buttons {
+        display: flex !important;
+        width: calc(100% + 30px);
+        margin-left: -15px;
+        margin-right: -15px;
+    }
+
+    .wizzy-apply-all-button-block {
+        width: 50%;
+        border-radius: 8.764px;
+        background: #ff6d1f;
+        margin-left: 1rem;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        border: 0;
+        padding: 0 3rem;
+        cursor: pointer;
+        font: inherit;
+        font-size: 1.5rem;
+        text-decoration: none;
+        color: rgb(var(--color-button-text));
+        min-width: calc(12rem + var(--buttons-border-width) * 2);
+        min-height: calc(4.5rem + var(--buttons-border-width) * 2);
+    }
+
+    .wizzy-filters-clear-all {
+        color: #ff6d1f;
+        color: #0f0f0f;
+        text-decoration: underline;
+        text-align: left;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 124.9%;
+        text-underline-offset: 0.3rem;
+        text-decoration-thickness: 0.1rem;
+        transition: text-decoration-thickness ease 100ms;
+    }
+
+    .wizzy-filters-clear-button-block {
+        width: 50%;
+        align-items: center;
+        display: flex;
+        justify-content: left;
+    }
+
+    .wizzy-mobile-filter-buttons {
+        border-top: 0.1rem solid rgba(var(--color-foreground), 0.08);
+        padding: 1rem 2rem;
+        width: 330px;
+        bottom: -15px;
+        margin-bottom: -15px;
+        position: sticky;
+        display: flex;
+        z-index: 2;
+        margin-top: auto;
+        margin-left: -30px;
+        background: var(--gradient-background);
+        box-shadow: -3px -6px 11.1px -7px #00000040;
+        left: 0px;
+    }
+
+    .wizzy-search-results-rendered .plp_top_rsidebar,
+    .wizzy-search-wrapper .plp_top_rsidebar {
+        margin-left: auto;
+        /* margin-top: 15px; */
+        margin-top: 0px;
+        border-radius: 4px;
+        width: 100%;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-top .wizzy-filters-facet-block {
+        margin-bottom: 0px !important;
+    }
+
+    .wz-filters-list-top-wrapper.fixedplp_top_rsidebar .plp_top_rsidebar {
+        width: calc(75% - 55px);
+        /* width: 75%; */
+    }
+
+    .wizzy-search-filters-drawer {
+        display: none !important;
+    }
+
+    .wizzy-search-wrapper.has-left-facets .wizzy-search-results-wrapper .wizzy-search-results-container {
+        margin-top: 0px;
+        width: calc(75% - 15px) !important;
+    }
+
+    .wizzy-search-wrapper.has-left-facets .wizzy-search-results-wrapper .wizzy-search-results-container .wizzy-search-results {
+        padding: 0;
+        margin-top: 30px;
+    }
+
+    /* Filters CSS Ends*/
+    .has-facets-in-drawer .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-filters-header {
+        width: 360px;
+        left: unset !important;
+    }
+
+    .has-facets-in-drawer .wizzy-search-filters-left-wrapper {
+        width: 360px;
+        left: unset !important;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .header-title {
+        color: #424242;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 124.9%;
+        text-transform: capitalize;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item .wizzy-facet-list-item-checkbox {
+        display: none !important;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item .wizzy-facet-list-item-count {
+        display: none !important;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 12px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item .wizzy-facet-list-item-label {
+        color: #424242;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 124.9%;
+        cursor: pointer;
+        border-radius: 6px;
+        border: 0.8px solid #d5d6d7;
+        background: #f5f5f5;
+        display: inline-flex;
+        padding: 5px 8px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-head {
+        padding: 0;
+        min-height: 0;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-head .facet-head-title {
+        color: #424242;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 124.9%;
+        text-transform: capitalize;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-filters-facet-block {
+        padding-top: 22px;
+        padding-bottom: 22px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item {
+        padding: 0;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-body {
+        margin-bottom: 0;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .facet-search-wrapper .facet-head-search .facet-head-search-icon {
+        width: 17px;
+        height: 17px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .facet-search-wrapper .facet-head-search {
+        width: 26px;
+        height: 26px;
+    }
+
+    .has-facets-in-drawer .wizzy-search-filters-left-wrapper {
+        padding-top: 40px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-filters-top .search-filters-top-wrapper {
+        display: none;
+    }
+
+    /* Filters CSS Ends*/
+    .wizzy-selected-filters {
+        margin-top: 15px;
+        display: none;
+    }
+
+    .wizzy-search-filters-top {
+        padding-left: 0px !important;
+    }
+
+    .wizzy-result-product .CLS_optionsItems {
+        /* display: flex; */
+        gap: 2px;
+    }
+
+    .wizzy-overlay-opened.wizzy-common-select-body-overlay .has-facets-in-drawer .wizzy-filters-bg {
+        opacity: 0;
+        display: none;
+    }
+}
+
+.wizzy-grid-filters-box .wizzy-facet-list-item.active .wizzy-facet-list-item-label {
+    border: none !important;
+    background: none !important;
+}
+
+.wizzy-facet-list-item.active .wizzy-facet-list-item-label {
+    border: 0.8px solid #ff6d1f !important;
+    background: #fff2e2 !important;
+    /* color: #ff6d1f !important; */
+}
+
+.wizzy-facet-list-item.active .wizzy-facet-list-item-label:after {
+    content: "";
+    background: url("https://cdn.shopify.com/s/files/1/0280/4793/3485/files/Vector_eb47d8d8-d357-482a-92ae-8e9c0f9aac70.svg?v=1733395274");
+    width: 18px;
+    height: 14px;
+    background-repeat: no-repeat;
+    background-position: right 0px center;
+}
+
+.wizzy-facet-list-item.active .wizzy-facet-list-item-label:after {
+    width: 14px;
+    height: 9px;
+    margin-top: 3px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='svg-icon' style='width: 1em; height: 1em;vertical-align: middle;fill: currentColor;overflow: hidden;' viewBox='0 0 1024 1024' version='1.1'%3E%3Cpath d='M602.512147 511.99738l402.747939-402.747939a63.999673 63.999673 0 0 0-90.509537-90.509537L512.00261 421.487843 109.254671 18.749904a63.999673 63.999673 0 0 0-90.509537 90.509537L421.493073 511.99738 18.755134 914.745319a63.999673 63.999673 0 0 0 90.509537 90.509537L512.00261 602.506917l402.747939 402.747939a63.999673 63.999673 0 0 0 90.509537-90.509537z' style='&%2310; fill: %23ff6d1f;&%2310;'/%3E%3C/svg%3E");
+}
+
+.wizzy-common-select-container .wizzy-common-select-options {
+    /* display: flex !important; */
+    /* position: relative;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+    top: unset;
+    left: unset;
+    border: unset; */
+}
+
+.wizzy-filters-overlay #whatsapp-message {
+    display: none !important;
+}
+
+.wizzy-common-select-container .wizzy-common-select-selector {
+    /* display: none !important; */
+}
+
+.wizzy-sort-wrapper-in-filter {
+    display: none;
+    /* padding-bottom: 15px;
+    padding-top: 22px;
+    border-bottom: 1px solid #ddd; */
+}
+
+.wizzy-common-select-option.selected {
+    color: #ff6d1f !important;
+}
+
+.sort_title {
+    transform: translate(0);
+    color: #424242;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 124.9%;
+}
+
+.wizzy-common-select-container .wizzy-common-select-options .wizzy-common-select-option {
+    color: #424242;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 124.9%;
+    cursor: pointer;
+    border-radius: 6px;
+    border: 0.8px solid #d5d6d7;
+    background: #f5f5f5;
+    display: inline-flex;
+    padding: 5px 8px;
+}
+
+.wz-filters-list-top-wrapper .plp_top_rsidebar .col_fil_top {
+    border-radius: 4px;
+    background: #f5f7f8;
+}
+
+/* @media screen and (max-width: 768px) { */
+@media screen and (max-width: 767px) {
+    .wizzy-body-end-wrapper {
+        display: none;
+    }
+
+    .wizzyMobileTapped .wizzy-body-end-wrapper {
+        display: block;
+    }
+
+    .wizzy-search-results-rendered.wizzyMobileTapped {
+        overflow: hidden !important;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list li.autocomplete-item-head {
+        color: #000;
+        margin-bottom: 8px;
+        text-transform: capitalize;
+        font-weight: 500;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions .autocomplete-item .wizzy-recent-search-clear-icon{
+        width: 5px;
+        height: 5px;
+        padding: 5px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products p.top-products-title {
+        color: #000;
+        text-transform: capitalize;
+        font-weight: 500;
+        /* display: none; */
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_fullprice {
+        display: inline-block !important;
+        margin-bottom: 20px;
+    }
+
+    .wizzy-autocomplete-wrapper {
+        /* max-height: 75vh !important; */
+    }
+
+    /* .mob_home_header_app.wz-home-page .wizzy-autocomplete-wrapper {
+        top: 190px !important;
+    } */
+
+    /* .wz-home-page .wizzy-autocomplete-wrapper {
+        top: 130px !important;
+    } */
+
+    /* .wizzy-autocomplete-wrapper
+    {
+        top: 90px !important;
+    } */
+
+    /* .wz-scroll .wizzy-autocomplete-wrapper {
+        top: 50px !important;
+    } */
+
+    /* .mob_home_header_app .wizzy-autocomplete-wrapper {
+        top: 140px !important;
+    } */
+
+    .wz-shift-footer .ft_footer {
+        /* margin-top: 1600px; */
+    }
+
+    /* .wz-home-page.wz-scroll .wizzy-autocomplete-wrapper {
+        top: 100px !important;
+    } */
+
+    .wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-results .wizzy-search-results-list {
+        margin-bottom: 26px;
+    }
+
+    .wizzy-grid-filters-box {
+        width: 95%;
+        margin: 10px;
+        z-index: 2;
+    }
+
+    /* Apply clear CSS */
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-search-filters-left-wrapper .wizzy-mobile-filter-buttons {
+        display: flex !important;
+    }
+
+    .wizzy-apply-all-button-block {
+        width: 50%;
+        border-radius: 8.764px;
+        background: #ff6d1f;
+        margin-left: 1rem;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        border: 0;
+        padding: 0 3rem;
+        cursor: pointer;
+        font: inherit;
+        font-size: 1.5rem;
+        text-decoration: none;
+        color: rgb(var(--color-button-text));
+        min-width: calc(12rem + var(--buttons-border-width) * 2);
+        min-height: calc(4.5rem + var(--buttons-border-width) * 2);
+    }
+
+    .wizzy-filters-clear-all {
+        color: #ff6d1f;
+        text-align: left;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 124.9%;
+        text-underline-offset: 0.3rem;
+        text-decoration-thickness: 0.1rem;
+        transition: text-decoration-thickness ease 100ms;
+        font-weight: 500;
+    }
+
+    .wizzy-filters-clear-button-block {
+        width: 50%;
+        align-items: center;
+        display: flex;
+        justify-content: left;
+    }
+
+    .wizzy-mobile-filter-buttons {
+        border-top: 0.1rem solid rgba(var(--color-foreground), 0.08);
+        padding: 1rem 2rem;
+        width: -webkit-fill-available;
+        bottom: -15px;
+        margin-bottom: -15px;
+        right: -15px;
+        margin-right: -15px;
+        position: sticky;
+        display: flex;
+        z-index: 2;
+        margin-top: auto;
+        margin-left: -15px;
+        background: var(--gradient-background);
+        box-shadow: -3px -6px 11.1px -7px #00000040;
+        left: 0px;
+    }
+
+    /* Apply clear CSS */
+    .wizzy-search-wrapper.mobileTapped {
+        z-index: 10;
+        top: 0;
+        padding: 0;
+    }
+
+    /* Filters CSS */
+
+    .wizzy-filters-overlay.wizzy-search-results-rendered .mob_top_search {
+        display: none !important;
+    }
+
+    .wizzy-filters-overlay.wizzy-search-results-rendered .mob_top_search.wz-search {
+        display: none !important;
+    }
+
+    .wizzy-filters-overlay.wizzy-search-results-rendered {
+        overflow: hidden !important;
+    }
+
+    .wizzy-filters-overlay.wizzy-search-results-rendered .mob_menu_footer {
+        display: none !important;
+    }
+
+    .has-facets-in-drawer .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-filters-header {
+        width: 360px;
+    }
+
+    .has-facets-in-drawer .wizzy-search-filters-left-wrapper {
+        width: 360px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .header-title {
+        color: #424242;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 124.9%;
+        text-transform: capitalize;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item .wizzy-facet-list-item-checkbox {
+        display: none !important;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item .wizzy-facet-list-item-count {
+        display: none !important;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 12px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item .wizzy-facet-list-item-label {
+        color: #424242;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 124.9%;
+        cursor: pointer;
+        border-radius: 6px;
+        border: 0.8px solid #d5d6d7;
+        background: #f5f5f5;
+        display: inline-flex;
+        padding: 5px 8px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-head {
+        padding: 0;
+        min-height: 0;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-head .facet-head-title {
+        color: #424242;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 124.9%;
+        text-transform: capitalize;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-filters-facet-block {
+        padding-top: 22px;
+        padding-bottom: 22px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item {
+        padding: 0;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .wizzy-facet-body {
+        margin-bottom: 0;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .facet-search-wrapper .facet-head-search .facet-head-search-icon {
+        width: 17px;
+        height: 17px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-filters-left .facet-search-wrapper .facet-head-search {
+        width: 26px;
+        height: 26px;
+    }
+
+    .has-facets-in-drawer .wizzy-search-filters-left-wrapper {
+        padding-top: 40px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-filters-top .search-filters-top-wrapper {
+        display: none;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-filters-header {
+        width: 100%;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-search-filters-left-wrapper {
+        width: 100%;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-results-container .wizzy-search-results .wizzy-search-results-list .wizzy-result-product {
+        border-top: 0.5px solid #e7e7e7;
+        border-bottom: 0.5px solid #e7e7e7 !important;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-results-container .wizzy-search-results .wizzy-search-results-list .wizzy-result-product .hw_product_box {
+        position: relative;
+    }
+
+    /* Filter css */
+    /* .wizzy-search-results-rendered .mob_top_search {
+        display: none;
+    }
+
+    .wizzy-search-results-rendered .mob_top_search.wz_search {
+        display: none;
+    } */
+
+    .wz-filters-list-top-wrapper {
+        /* height: 99%; */
+        position: relative;
+        left: 0;
+        width: 100%;
+    }
+
+    .wizzy-search-results-rendered .plp_top_rsidebar {
+        position: sticky;
+        top: 60px;
+        z-index: 1000;
+        border-bottom: none;
+        max-width: 100vw;
+        overflow: scroll;
+        /* padding-top: 10px; */
+        /* padding-bottom: 8px; */
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-results-container .wizzy-search-results {
+        border-top: 0;
+    }
+
+    .wizzy-search-wrapper {
+        padding-top: 0px;
+    }
+
+    .mob_top_search.wz-search {
+        display: none !important;
+    }
+
+    .wizzy-search-results-rendered .mob_top_search.wz-search {
+        display: flex !important;
+    }
+
+    .wz-mobile-searchbox.wz-hidden-desktop {
+        margin-top: 0;
+    }
+
+    .wizzy-search-results-rendered .mob_home_header {
+        display: none !important;
+    }
+
+    .wizzy-search-wrapper.has-filters-button-at-top .wizzy-search-summary-wrapper {
+        padding-top: 0px;
+        margin-bottom: 8px;
+    }
+
+    .wizzy-mobile-filter-button {
+        display: none !important;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-filters-top {
+        width: 100%;
+        padding-left: 0;
+    }
+
+    .wizzy-search-wrapper {
+        z-index: 2;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-results .wizzy-search-results-list .wizzy-result-product {
+        width: 50% !important;
+        max-width: 50% !important;
+        gap: 12px;
+        display: block !important;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-results .wizzy-search-results-list .wizzy-result-product {
+        border-right: 1px solid #e7e7e7 !important;
+        /* border-top: 1px solid #e7e7e7 !important; */
+        padding: 10px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-results .wizzy-search-results-list {
+        gap: 0px !important;
+        row-gap: 0px !important;
+    }
+
+    .hw_deal_single {
+        width: 100% !important;
+    }
+
+    .wizzy-result-product .hw_proddesc {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        justify-content: space-between;
+        height: auto;
+        position: relative;
+    }
+
+    .wizzy-result-product .CLS_NewATCWidget {
+        margin-top: 0;
+        width: 100%;
+    }
+
+    .wizzy-result-product .hw_card_btnprice .product-forma {
+        display: none !important;
+    }
+
+    .wizzy-result-product .CLS_optionsOuter {
+        display: none !important;
+    }
+
+    .wizzy-result-product .hw_product_box_img img {
+        border-radius: 4px;
+    }
+
+    .wizzy-search-summary-container .wizzy-summary-head {
+        font-size: 14px !important;
+    }
+
+    .wz-filters-list-top-wrapper .plp_top_rsidebar .col_fil_top {
+        padding: 8px 0 !important;
+        background: #f5f7f8;
+    }
+}
+
+/* Wizzy Autocomplete Banner Styles */
+.wizzy-autocomplete-banner {
+    margin-top: 20px;
+    padding: 0 10px;
+}
+
+.wizzy-autocomplete-banner .hw_container {
+    max-width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.wizzy-autocomplete-banner .wizzy-banner-wrapper {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #ccc transparent;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 10px;
+}
+
+.wizzy-autocomplete-banner .wizzy-banner-wrapper::-webkit-scrollbar {
+    height: 4px;
+}
+
+.wizzy-autocomplete-banner .wizzy-banner-wrapper::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.wizzy-autocomplete-banner .wizzy-banner-wrapper::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 2px;
+}
+
+.wizzy-autocomplete-banner .wizzy-banner-item {
+    flex: 0 0 auto;
+    width: calc(30% - 9px);
+    min-width: calc(25% - 9px);
+    position: relative;
+}
+
+.wizzy-autocomplete-banner .wizzy-banner-item a {
+    display: block;
+    text-decoration: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.wizzy-autocomplete-banner .wizzy-banner-item picture {
+    display: block;
+    width: 100%;
+}
+
+.wizzy-autocomplete-banner .wizzy-banner-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px 12px 0 0;
+}
+
+.wizzy-autocomplete-banner .hw_homecard {
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.wizzy-autocomplete-banner .hw_title_style8_inner {
+    padding: 24px 16px;
+    border-radius: 0 0 12px 12px;
+    background: #fff;
+    margin: 0;
+}
+
+.wizzy-autocomplete-banner .hw_title_style8 h4 {
+    color: #151515;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 124.4%;
+    margin: 0;
+}
+
+.wizzy-autocomplete-banner .hw_style8_flex {
+    width: 100%;
+}
+
+@media screen and (max-width: 767px) {
+    .wizzy-autocomplete-banner {
+        margin-top: 15px;
+        padding: 0 5px;
+    }
+
+    .wizzy-autocomplete-banner .wizzy-banner-item {
+        width: calc(40% - 6px);
+        min-width: calc(40% - 6px);
+    }
+
+    .wizzy-autocomplete-banner .hw_title_style8_inner {
+        padding: 16px 12px;
+    }
+
+    .wizzy-autocomplete-banner .hw_title_style8 h4 {
+        font-size: 16px;
+    }
+}
+
+/* Autocomplete product css */
+/* Autocomplete Top Products - Collection Page Style */
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products {
+    display: flex;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 12px;
+    row-gap: 40px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex-wrap: nowrap;
+    overflow: auto;
+    max-width: 100%;
+    width: 100%;
+    flex-direction: row;
+}
+
+.wizzy-search-wrapper .wizzy-search-filters-left .facet-search-wrapper .facet-head-search {
+    z-index: 1;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item {
+    border: 1px solid #b0d6ff;
+    border-radius: 12px;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    width: 35%;
+    flex: 0 0 35%;
+    max-width: 100%;
+    background: #fff;
+    overflow: hidden;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_deal_single {
+    overflow: hidden;
+    width: 100%;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_box {
+    width: 100%;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_box>a {
+    display: block;
+    text-decoration: none;
+    width: 100%;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_box_img {
+    position: relative;
+    border-radius: 8px 8px 0 0;
+    background: unset;
+    padding: 0;
+    width: 100%;
+    overflow: hidden;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_box_img img {
+    border-radius: 8px 8px 0 0;
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 150px;
+    background: #f4f6fa;
+    padding-top: 12px;
+    object-fit: contain;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_sales_label {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    width: 100%;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_sales_label .sales_label_card {
+    position: absolute;
+    background: linear-gradient(90deg, #0fa175 0%, #1bb877 56%, #2dd97b 100%);
+    border-radius: 6px 6px 1px 1px;
+    width: calc(100% + 2px);
+    padding: 6px 12px;
+    color: #fff;
+    text-align: center;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.2;
+    top: -0px;
+    left: -1px;
+    box-sizing: border-box;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_review {
+    position: absolute;
+    bottom: 10px;
+    left: 8px;
+    background: #fff;
+    border-radius: 6px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_proddesc {
+    padding-top: 0px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between;
+    margin-top: 12px;
+    background: #fff;
+    padding: 12px;
+    border-radius: 0 0 12px 12px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_card_btnprice {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    padding-top: 12px;
+    border-top: 1px solid #dfdfdf;
+    align-items: center;
+    min-height: 55px;
+    margin-top: 6px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_fullprice {
+    line-height: 1;
+    display: flex;
+    gap: 3px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_fullprice .hw_productPrice {
+    color: #424242;
+    font-size: 13px;
+    margin-right: 4px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 124.9%;
+    letter-spacing: -0.6px !important;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_withdis {
+    line-height: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_fullprice .hw_compare_price {
+    color: #0000004d;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 124.9%;
+    letter-spacing: -0.5px !important;
+    text-decoration: line-through;
+    margin-right: 0px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_fullprice span.hw_offs {
+    position: relative;
+    color: #108f55;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 124.9%;
+    letter-spacing: -0.5px !important;
+    padding: 0 6px;
+}
+
+.wizzy-search-wrapper.has-left-facets .wizzy-search-results-wrapper .wizzy-search-results-container {
+    margin-top: 0px;
+}
+
+.wizzy-search-results-rendered .nm-portal {
+    display: none !important;
+}
+
+.wizzy-filters-overlay .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-filters-close-btn {
+    display: block !important;
+}
+
+.swiper-slide.NoData {
+    display: none !important;
+}
+
+.wizzy-search-results-rendered .product-media-modal {
+    display: none !important;
+}
+
+.wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item.active .wizzy-facet-list-item-label .wizzy-facet-item-swatch-wrapper.facet-visual-swatch {
+    border: none;
+}
+
+.wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item .wizzy-facet-list-item-label .wizzy-facet-item-swatch-wrapper.facet-visual-swatch {
+    border: none;
+}
+
+/* @media screen and (max-width: 768px) { */
+@media screen and (max-width: 767px) {
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item .wizzy-facet-list-item-label .wizzy-facet-item-swatch.facet-visual-swatch {
+        margin: 0;
+        border: 0;
+        width: 14px;
+        height: 14px;
+        display: inline-block;
+        border-radius: 100%;
+        margin-bottom: -3px;
+        margin-right: 3px;
+        border: 1px solid #b7b7b7;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item .wizzy-facet-list-item-label .wizzy-facet-item-swatch-wrapper.facet-visual-swatch {
+        padding: 0;
+    }
+
+    .wizzy-autocomplete-open .productsouter .plp_top_rsidebar {
+        display: none !important;
+    }
+
+    .wizzy-autocomplete-open {}
+
+    .wizzy-search-wrapper .hw_product_review {
+        display: none;
+    }
+
+    .wizzy-search-empty-results-wrapper.mobileTapped {
+        position: relative;
+        z-index: 10;
+        top: 0;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 12px;
+        row-gap: 0;
+        width: 100%;
+        overflow-x: visible;
+        overflow-y: visible;
+        flex-wrap: wrap;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item {
+        width: 100%;
+        max-width: 100%;
+        display: block;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_proddesc {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        justify-content: space-between;
+        height: auto;
+        position: relative;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_card_btnprice {
+        width: 100%;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_fullprice .hw_productPrice {
+        font-size: 13px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_fullprice .hw_compare_price {
+        font-size: 12px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_fullprice span.hw_offs {
+        font-size: 12px;
+    }
+}
+
+/* Override existing autocomplete styles for desktop */
+/* @media screen and (min-width: 769px) { */
+@media screen and (min-width: 768px) {
+    /* .wizzy-autocomplete-wrapper {
+        width: 500px !important;
+        border: 0.8px solid #e7e7e7 !important;
+        /* border-radius: 20px !important; */
+        padding: 0 16px;
+        top: 98.7969px !important;
+        left: 140px !important;
+        border-radius: 20px !important;
+        clip-path: inset(0 round 2.25rem);
+    } */
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list.default-autocomplete,
+    .wz-popular-brands-banner,
+    .wz-shop-by-store-banner {
+        padding: 10px 0 0 0 !important;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products {
+        flex-wrap: nowrap;
+        width: 100%;
+        max-width: 100%;
+        justify-content: flex-start;
+    }
+
+    .wz-popular-brands-list .wz-brand-item {
+        padding: 8px;
+        width: 80px;
+    }
+
+    .wz-filters-list-top-wrapper .plp_top_rsidebar .col_fil_top {
+        padding: 8px 16px;
+    }
+}
+
+.wizzy-autocomplete-wrapper {
+    margin-top: 0;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_proddesc {
+    padding-top: 0px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    justify-content: space-between;
+    margin-top: 0px;
+    background: #fff;
+    padding: 12px;
+    border-radius: 0 0 12px 12px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_prod_inner {
+    width: 100%;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_proddesc_inner {
+    width: 100%;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_brand {
+    margin-bottom: 8px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_brand a {
+    margin: 0;
+    overflow: hidden;
+    color: #ff6d1f;
+    text-overflow: ellipsis;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.16px;
+    text-decoration: none;
+    display: block;
+    white-space: nowrap;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_protitle {
+    margin-top: 4px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_protitle a {
+    text-decoration: none;
+    display: block;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_protitle p {
+    overflow: hidden;
+    color: #151515;
+    text-overflow: ellipsis;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: 0.16px;
+    margin: 0;
+    /* Two line truncation */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    /* Ends */
+}
+
+/* @media screen and (max-width: 768px) { */
+@media screen and (max-width: 767px) {
+    .wizzy-autocomplete-wrapper {
+        box-shadow: none;
+        margin-top: 10px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_protitle p {
+        font-size: 14px;
+        line-height: 1.3;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_brand a {
+        font-size: 14px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_proddesc {
+        padding: 10px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products {
+        flex-wrap: nowrap;
+        padding: 0 15px;
+        margin-bottom: 10px;
+        max-width: 100%;
+        overflow: auto;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item {
+        width: 21%;
+    }
+
+    .wz-autocomplete-sugegstions-products-wrapper {
+        max-width: 100%;
+        flex-direction: column;
+        display: flex;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item {
+        width: 54%;
+    }
+
+    .wizzy-autocomplete-banner {
+        margin-top: 15px;
+        padding: 0 5px;
+        display: flex;
+        gap: 0px;
+        justify-content: center;
+        padding: 10px;
+        margin-bottom: 10px;
+        flex-direction: column;
+    }
+
+    /* new sort by button in mobile*/
+
+    .wizzy-sort-wrapper-in-filter .wizzy-search-sort-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        z-index: 3;
+        padding: 24px 16px 8px 16px;
+        background: #fff;
+        border-radius: 8px 8px 0 0;
+    }
+
+    .wizzy-sort-wrapper-in-filter .wizzy-search-sort-header span {
+        color: #0f0f0f;
+        font-size: 14px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+    }
+
+    .wizzy-sort-wrapper-in-filter .wizzy-search-sort-header button.close-sort {
+        background: #fff;
+        width: 32px;
+        height: 32px;
+        border-radius: 50%;
+        border: none;
+        position: absolute;
+        right: 10px;
+        top: 10px;
+        font-size: 25px;
+        font-weight: 500;
+        color: #000 !important;
+    }
+
+    .wizzy-overlay-opened.wizzy-common-select-body-overlay {
+        overflow: hidden !important;
+    }
+
+    .wizzy-sort-wrapper-in-filter .wizzy-common-select-selector {
+        display: none !important;
+    }
+
+    .wizzy-sort-wrapper-in-filter .wizzy-common-select-container .wizzy-common-select-options {
+        position: relative;
+    }
+
+    .wizzy-overlay-opened.wizzy-common-select-body-overlay .wizzy-sort-wrapper-in-filter {
+        position: fixed;
+        display: block;
+        bottom: 0;
+        /* padding: 24px 16px; */
+        background: #fff;
+        border-radius: 8px 8px 0 0;
+        box-shadow: 0 -4px 20px #00000026;
+        z-index: 99999;
+        max-height: 80vh;
+    }
+
+    .wizzy-overlay-opened.wizzy-common-select-body-overlay .wizzy-search-wrapper {
+        z-index: 1000;
+    }
+
+    .wizzy-sort-wrapper-in-filter {
+        display: none;
+    }
+
+    .wizzy-sort-wrapper-in-filter .wizzy-common-select-container .wizzy-common-select-options .wizzy-common-select-option {
+        border-radius: 8px;
+        border: 0.8px solid #e7e7e7;
+        background: #fff;
+        box-shadow: 0 1px 4px 2px #0f0f0f0a;
+        padding: 0 8px;
+        justify-content: center;
+        align-items: center;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 30px;
+        color: #0f0f0f;
+    }
+
+    .wizzy-sort-wrapper-in-filter .wizzy-common-select-container .wizzy-common-select-options .wizzy-common-select-option.selected {
+        color: #ff6d1f;
+        border: 0.8px solid #ff6d1f;
+        background: #fff2e2;
+    }
+
+    .wizzy-overlay-opened.wizzy-common-select-body-overlay .wizzy-sort-wrapper-in-filter .wizzy-common-select-overlay {
+        z-index: 2;
+        background: rgb(0 0 0 / 0.35);
+        width: 100%;
+        height: 100%;
+        position: fixed;
+        left: 0;
+        top: 0;
+        display: block !important;
+    }
+
+    .wizzy-overlay-opened.wizzy-common-select-body-overlay .wizzy-sort-wrapper-in-filter .wizzy-common-select-options {
+        display: flex !important;
+        background: white;
+        top: 0px;
+        border: none;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 24px 16px;
+    }
+
+    .wizzy-sort-wrapper-in-filter .wizzy-common-select-container {
+        display: flex;
+        flex-direction: column;
+        background: #fff;
+        z-index: 4;
+    }
+}
+
+/* Autocomplete product css ends */
+
+/* Popular Brands Banner Styles */
+.wz-popular-brands-banner {
+    padding: 20px 10px;
+}
+
+.wz-popular-brands-banner .popular-brand-text {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #0f0f0f;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 124.9%;
+    margin: 0 0 12px;
+    text-transform: capitalize;
+}
+
+.wz-popular-brands-list {
+    gap: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    padding-bottom: 5px;
+}
+
+.wz-popular-brands-list .wz-brand-item img{
+    width: 48px;
+    height: 48px;
+}
+
+.wz-popular-brands-list .wz-brand-item {
+    width: 80px;
+    text-decoration: none;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    font-size: 11px;
+    gap: 8px;
+    color: #0f0f0f;
+}
+
+.wz-shop-by-store-banner {
+    padding: 20px 10px;
+}
+
+.wz-shop-by-store-list {
+    gap: 8px;
+    display: flex;
+    flex-wrap: wrap;
+    padding-bottom: 5px;
+}
+
+.shop-by-store-text {
+    font-size: 16px;
+    margin-bottom: 15px;
+    color: #0f0f0f;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 124.9%;
+    margin: 0 0 12px;
+    text-transform: capitalize;
+}
+
+.wz-store-item {
+    width: 160px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #f4f6fa;
+    border-radius: 8px;
+    position: relative;
+}
+
+.wz-store-content {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding-left: 10px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+}
+
+.wz-store-text {
+    font-size: 12px;
+    margin: 0;
+    font-weight: 500;
+}
+
+.wz-store-image {
+    position: absolute;
+    top: 5px;
+    left: 106px;
+}
+
+.wz-store-image img {
+    width: 38px;
+    height: 55px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list.default-autocomplete li.autocomplete-item-head {
+    color: #0f0f0f;
+    text-transform: unset;
+    width: 100%;
+    font-weight: 500;
+    padding: 0;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list.default-autocomplete {
+    flex-wrap: wrap;
+    display: flex;
+    padding: 0 10px;
+}
+
+.wizzy-recent-search-icon {
+    display: none !important;
+}
+
+.default-autocomplete span.wizzy-autocomplete-label {
+    width: 100%;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list.default-autocomplete li.autocomplete-item a.autocomplete-link {
+    align-items: center;
+    padding: 4px 8px;
+    color: #0f0f0f;
+    text-decoration: none;
+    font-weight: 400;
+    position: relative;
+    align-items: center;
+    border: 0.8px solid #e7e7e7;
+    border-radius: 8px;
+    font-size: 13px;
+    gap: 5px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 3px 5px rgb(0 0 0 / 0.15);
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions .autocomplete-item .wizzy-recent-search-clear-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1997/xlink' fill='%230f0f0f' height='11' width='11' version='1.1' id='Capa_1' viewBox='0 0 490 490' xml:space='preserve'%3E%3Cpolygon points='456.851,0 245,212.564 33.149,0 0.708,32.337 212.669,245.004 0.708,457.678 33.149,490 245,277.443 456.851,490 489.292,457.678 276.331,245.004 489.292,32.337 '/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 8px;
+    height: 8px;
+    position: static;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions .autocomplete-item .wizzy-recent-search-clear-icon:hover {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1997/xlink' fill='%230f0f0f' height='11' width='11' version='1.1' id='Capa_1' viewBox='0 0 490 490' xml:space='preserve'%3E%3Cpolygon points='456.851,0 245,212.564 33.149,0 0.708,32.337 212.669,245.004 0.708,457.678 33.149,490 245,277.443 456.851,490 489.292,457.678 276.331,245.004 489.292,32.337 '/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 8px;
+    height: 8px;
+    position: static;
+    background-color: #fff;
+    border-radius: unset;
+}
+
+/* Autocomplete NEW design */
+.wz-searchIcon-svg {
+    margin-right: 10px;
+    height: 25px;
+}
+
+.wz-autocomplete-sugegstions-products-wrapper {
+    width: 100%;
+    flex-direction: column;
+}
+
+.wizzy-autocomplete-wrapper.onLeft .wizzy-autocomplete-suggestions {
+    width: 100%;
+    padding-bottom: 16px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list.default-autocomplete li.autocomplete-item a.autocomplete-link .autocomplete-text-wrapper {
+    display: none;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list li.autocomplete-item.recent-search a.autocomplete-link{
+    box-shadow: none;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list li.autocomplete-item a.autocomplete-link .autocomplete-text-wrapper {
+    position: relative;
+    right: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    background: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CgogPGc+CiAgPHRpdGxlPmJhY2tncm91bmQ8L3RpdGxlPgogIDxyZWN0IGZpbGw9Im5vbmUiIGlkPSJjYW52YXNfYmFja2dyb3VuZCIgaGVpZ2h0PSI0MDIiIHdpZHRoPSI1ODIiIHk9Ii0xIiB4PSItMSIvPgogPC9nPgogPGc+CiAgPHRpdGxlPkxheWVyIDE8L3RpdGxlPgogIDxwYXRoIGlkPSJzdmdfMyIgZD0ibTE2LjYzMSwxOS4wMTVsMS4zODQsLTEuNDVsLTkuNTUsLTkuNjJsNi41OSwwbDAsLTJsLTEwLDBsMCwxMGwyLDBsMCwtNi41OWw5LjU3Niw5LjY2eiIgZmlsbC1ydWxlPSJub256ZXJvIiBmaWxsPSIjOTc5Nzk3Ii8+CiA8L2c+Cjwvc3ZnPg==") center no-repeat;
+    box-sizing: border-box;
+    transform: rotate(90deg);
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products {
+    width: 100%;
+    border-right: 0;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list li.autocomplete-item a.autocomplete-link {
+    font-size: 15px;
+    align-items: center;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products .autocomplete-top-products-view-more .wizzy-autocomplete-top-products-view-more {
+    text-decoration: underline;
+    background: white;
+    color: #2b3990;
+    font-weight: 500;
+    font-size: 15px;
+    padding: 16px 5px 7px 5px;
+    margin-top: 0px;
+    font-family: "Rubik";
+    column-gap: 0;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products .autocomplete-top-products-view-more .wizzy-autocomplete-top-products-view-more:hover {
+    background: white;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products .autocomplete-top-products-view-more .wizzy-autocomplete-top-products-view-more::after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='svg-icon' style='width: 1em; height: 1em;vertical-align: middle;fill: currentColor;overflow: hidden;' viewBox='0 0 1024 1024' version='1.1'%3E%3Cpath d='M341.957209 959.354678c-12.893658 0-25.842575-4.425799-36.386722-13.467733-23.493064-20.10592-26.224268-55.426357-6.064113-78.891791L603.929736 511.789199l-304.423361-355.206978c-20.160155-23.465434-17.427928-58.786894 6.064113-78.891791 23.437805-20.024056 58.786894-17.373693 78.837556 6.064113l335.675132 391.620305c17.974373 20.952194 17.974373 51.875484 0 72.827679l-335.675132 391.620305C373.371686 952.717514 357.691565 959.354678 341.957209 959.354678z' style='&%2310; fill: %232B3990;&%2310;'/%3E%3C/svg%3E");
+    width: 14px;
+    height: 14px;
+    margin-top: 2px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions .wizzy-recent-search-clear-all {
+    font-size: 13px;
+    font-weight: 400;
+    color: #2b3990;
+    text-decoration: underline;
+}
+
+.default-autocomplete span.wizzy-autocomplete-label.recent-search {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+@media screen and (min-width: 768px) {
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products {
+        flex-wrap: wrap;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item {
+        width: 100%;
+        flex: 0 0 100%;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_deal_single {
+        width: fit-content;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_box_img img {
+        width: 24px;
+        height: auto;
+        min-height: unset !important;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item {
+        flex-direction: row;
+        border: none;
+        align-items: center;
+        column-gap: 8px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_box_img img {
+        width: 32px;
+        height: 32px;
+        padding-top: 0;
+        object-fit: contain;
+        min-height: unset !important;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products {
+        row-gap: 16px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_protitle p {
+        font-size: 15px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_box_img {
+        border-radius: 2px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products {
+        padding-top: 0;
+    }
+
+    .wizzy-autocomplete-wrapper.onLeft .wizzy-autocomplete-top-products {
+        padding: 7px 15px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_proddesc_inner {
+        width: 95%;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_proddesc {
+        width: 90%;
+        padding: 0;
+    }
+
+    .wizzy-result-product .CLS_max-discount {
+        display: none;
+    }
+}
+
+/* @media screen and (max-width: 768px) { */
+@media screen and (max-width: 767px) {
+    .wizzy-search-form-wrapper.mobileTapped .wizzy-search-back .wizzy-icon {
+        background: none;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products {
+        flex-wrap: wrap;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item {
+        width: 100%;
+        flex: 0 0 100%;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_deal_single {
+        width: fit-content !important;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_box_img img {
+        width: 24px;
+        height: auto;
+        min-height: unset !important;
+        min-width: auto;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item {
+        display: flex;
+        flex-direction: row;
+        border: none;
+        align-items: center;
+        padding: 10px 15px;
+        column-gap: 8px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_box_img img {
+        width: 32px;
+        height: 32px;
+        padding-top: 0;
+        object-fit: contain;
+        min-height: unset !important;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products {
+        row-gap: 0;
+        padding-left: 0;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_protitle p {
+        font-size: 14px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_box_img {
+        border-radius: 2px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products {
+        padding-top: 15px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products {
+        padding-right: 0;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products {
+        padding-right: 0;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_proddesc_inner {
+        width: 95%;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_proddesc {
+        width: 90%;
+        padding: 0;
+    }
+
+    .wizzy-autocomplete-top-products .autocomplete-text-wrapper {
+        /* width: 45px !important;
+        height: 40px !important; */
+    }
+
+    .wz-popular-brands-list {
+        gap: 8px;
+        display: flex;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list.default-autocomplete{
+        padding: 0 16px;
+    }
+
+    .wz-popular-brands-banner, .wz-shop-by-store-banner{
+        padding: 20px 16px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list.default-autocomplete li.autocomplete-item-head {
+        padding: 0;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list.default-autocomplete li.autocomplete-item a.autocomplete-link {
+        font-size: 11px;
+        margin: 0 6px 10px 0;
+    }
+
+    .wz-popular-brands-list .wz-brand-item {
+        font-size: 10px;
+        width: 23%;
+        padding: 6px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions ul.autocomplete-suggestions-list li.autocomplete-item a.autocomplete-link {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products .autocomplete-top-products-view-more .wizzy-autocomplete-top-products-view-more {
+        justify-content: flex-start;
+        /* margin-left: 10px; */
+        font-size: 14px;
+        padding: 10px 15px;
+        margin: 0;
+        width: 100%;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-suggestions .wizzy-recent-search-clear-all {
+        font-size: 12px;
+    }
+
+    .default-autocomplete span.wizzy-autocomplete-label.recent-search {
+        font-size: 11px;
+    }
+}
+
+/* .wizzy-autocomplete-top-products .autocomplete-product-wrapper { */
+.wizzy-autocomplete-top-products .autocomplete-link{
+    position: relative;
+    right: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    background: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CgogPGc+CiAgPHRpdGxlPmJhY2tncm91bmQ8L3RpdGxlPgogIDxyZWN0IGZpbGw9Im5vbmUiIGlkPSJjYW52YXNfYmFja2dyb3VuZCIgaGVpZ2h0PSI0MDIiIHdpZHRoPSI1ODIiIHk9Ii0xIiB4PSItMSIvPgogPC9nPgogPGc+CiAgPHRpdGxlPkxheWVyIDE8L3RpdGxlPgogIDxwYXRoIGlkPSJzdmdfMyIgZD0ibTE2LjYzMSwxOS4wMTVsMS4zODQsLTEuNDVsLTkuNTUsLTkuNjJsNi41OSwwbDAsLTJsLTEwLDBsMCwxMGwyLDBsMCwtNi41OWw5LjU3Niw5LjY2eiIgZmlsbC1ydWxlPSJub256ZXJvIiBmaWxsPSIjOTc5Nzk3Ii8+CiA8L2c+Cjwvc3ZnPg==") center no-repeat;
+    box-sizing: border-box;
+    transform: rotate(90deg);
+    display: block;
+}
+
+.wizzy-autocomplete-top-products .autocomplete-link {
+    display: inline-block;
+}
+
+.wz-hidden-mobile {
+    position: relative;
+}
+
+.wz-searchbox-desktop-wrapper-inner svg.wz-autocomplete-cross-icon {
+    left: auto;
+    cursor: pointer;
+    position: absolute;
+    right: 12px;
+    top: 10px;
+    height: 18px;
+    width: 18px;
+    /* display: block !important; */
+}
+
+/* Autocomplete NEW design */
+
+.wz-filters-list-top-wrapper .wizzy-search-filters-drawer-button {
+    display: none;
+    margin-right: 10px;
+    /* margin-top: 2px; */
+}
+
+.wz-filters-list-top-wrapper .swiper-container .wizzy-search-filters-drawer-button {
+    display: block;
+}
+
+.wz-filters-list-top-wrapper .wizzy-filters-desktop-entry {
+    /* align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    display: flex;
+    /* width: 108px; 
+    color: #000;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.5;
+    text-transform: capitalize;
+    padding: 0 4px;
+    border-radius: 7.446px;
+    border: .993px solid #D5D6D7;
+    background: #f5f5f5;
+    height: 31px;
+    background: white;
+    width: max-content;
+    max-width: 125px;
+    height: 40px; */
+
+    border-radius: 8px;
+    border: 1px solid #e7e7e7;
+    background: #fff;
+    padding: 4px 8px;
+    justify-content: center;
+    font-size: 16px;
+    color: #0f0f0f;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-sizing: border-box;
+    font-family: "Rubik";
+}
+
+.wz-filters-list-top-wrapper .filter-btn .wizzy-filters-desktop-entry {
+    background-image: url(/cdn/shop/files/Vector_14.svg?v=1765514995) !important;
+    padding-left: 34px !important;
+    background-position: 8px !important;
+    background-repeat: no-repeat !important;
+    background-size: 18px !important;
+    width: fit-content;
+}
+
+.wizzy-common-select-container .wizzy-common-select-selector {
+    background-image: url("/cdn/shop/files/Vector_15.svg?v=1765514995") !important;
+    padding-left: 28px !important;
+    background-position: 8px !important;
+    background-repeat: no-repeat !important;
+    background-size: 12px !important;
+    border-radius: 8px;
+    border: 1px solid #e7e7e7;
+    background: #fff;
+    padding: 4px 8px;
+    font-size: 16px;
+    color: #0f0f0f;
+    height: 40px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    cursor: pointer;
+    box-sizing: border-box;
+    font-family: Rubik;
+    min-width: auto;
+}
+
+.sort-applied .wizzy-common-select-container .wizzy-common-select-selector {
+    background-color: #ffede8;
+    border-color: #ff6d1f;
+    color: #ff6d1f;
+    background-image: url("/cdn/shop/files/Vector_16.svg?v=1765524772") !important;
+}
+
+.wizzy-common-select-container .wizzy-common-select-selector .wizzy-common-select-label {
+    font-weight: 400;
+}
+
+.wizzy-common-select-selectedItem {
+    display: none;
+}
+
+.wizzy-common-select-container .wizzy-common-select-selector .wizzy-common-select-label:after,
+.wizzy-common-select-container .wizzy-common-select-selector:after {
+    content: unset;
+}
+
+.wz-filters-list-top-wrapper .sort .wizzy-filters-desktop-entry {
+    background-color: #ffede8;
+    border-color: #ff6d1f;
+    color: #ff6d1f;
+    background-image: url("/cdn/shop/files/Vector_16.svg?v=1765524772") !important;
+    padding-left: 28px !important;
+    background-position: 8px !important;
+    background-repeat: no-repeat !important;
+    background-size: 12px !important;
+}
+
+.wz-filters-list-top-wrapper .wizzy-filters-desktop-entry .wiz-filter:after {
+    content: "";
+    display: block;
+    width: 20px;
+    height: 20px;
+    margin-top: -1px;
+    margin-right: 0px;
+    /* background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='svg-icon' style='width: 1em; height: 1em;vertical-align: middle;fill: currentColor;overflow: hidden;' viewBox='0 0 1024 1024' version='1.1'%3E%3Cpath d='M755.342 433.89L537.778 671.8a34.238 34.238 0 0 1-25.718 11.637 34.238 34.238 0 0 1-25.72-11.637L268.777 433.89c-10.621-11.218-13.903-27.568-8.414-42.009s18.737-24.525 34.133-25.897h434.949c15.455 1.313 28.761 11.337 34.251 25.838 5.55 14.5 2.268 30.79-8.354 42.068z'/%3E%3C/svg%3E"); */
+}
+
+.wz-filters-list-top-wrapper .wizzy-filters-button {
+    content: "";
+    width: 20px;
+    height: 16px;
+    margin-top: -1px;
+    margin-right: 6px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' version='1.1' width='256' height='256'%3E%3Cpath d='M0 0 C5.69699204 4.60607867 10.32983202 9.48667225 12.9375 16.375 C14.22709625 16.36833817 15.5166925 16.36167633 16.84536743 16.35481262 C28.99900787 16.29399568 41.15261742 16.24902446 53.3063755 16.21956348 C59.55473803 16.20390814 65.80297771 16.18267192 72.05126953 16.14868164 C78.08129458 16.11608402 84.11120147 16.098146 90.14130783 16.09036827 C92.44180537 16.08482553 94.74229645 16.07400197 97.04274368 16.05780983 C100.26512882 16.03603065 103.48702575 16.03303334 106.70947266 16.03442383 C107.66037781 16.023638 108.61128296 16.01285217 109.59100342 16.0017395 C114.79674018 16.02604374 118.43805321 16.44732621 122.9375 19.375 C124.72029682 21.72505035 124.93863938 23.38265009 125.375 26.3125 C124.78881947 30.4157637 123.06271724 31.7706523 119.9375 34.375 C117.607301 35.5400995 116.26750001 35.49832151 113.67282104 35.49525452 C112.77817139 35.49662918 111.88352173 35.49800385 110.96176147 35.49942017 C109.97777374 35.49582489 108.99378601 35.49222961 107.97998047 35.48852539 C106.94580994 35.48867142 105.9116394 35.48881744 104.84613037 35.4889679 C101.41562834 35.48826924 97.98518009 35.48047901 94.5546875 35.47265625 C92.18100006 35.4707919 89.80731223 35.46936808 87.43362427 35.46836853 C81.17660465 35.46454466 74.91960813 35.45471547 68.66259766 35.44366455 C62.2815787 35.43344764 55.90055602 35.42887031 49.51953125 35.42382812 C36.99217763 35.4130931 24.46484004 35.39620961 11.9375 35.375 C11.79884521 36.15367432 11.66019043 36.93234863 11.51733398 37.73461914 C10.26770442 43.42503753 5.9793743 47.86864795 1.390625 51.25390625 C-6.78905462 56.27545513 -13.45354527 57.18797854 -23.0625 56.375 C-26.36546298 55.4638378 -29.13141937 54.13364838 -32.0625 52.375 C-32.69929688 52.00117188 -33.33609375 51.62734375 -33.9921875 51.2421875 C-38.99656678 47.99900608 -43.34343544 43.73858933 -44.62158203 37.75976562 C-44.76708496 36.97279297 -44.91258789 36.18582031 -45.0625 35.375 C-45.9095752 35.39594727 -46.75665039 35.41689453 -47.62939453 35.43847656 C-50.79390393 35.50694055 -53.95803391 35.55693987 -57.12304688 35.59472656 C-58.48873368 35.61475319 -59.85433569 35.64198332 -61.21972656 35.67675781 C-63.19037102 35.72566432 -65.16165983 35.74591347 -67.1328125 35.765625 C-68.31633301 35.78657227 -69.49985352 35.80751953 -70.71923828 35.82910156 C-74.75745048 35.28060772 -76.90339889 33.898761 -80.0625 31.375 C-81.72676454 28.04647092 -81.44607035 24.71749624 -80.4375 21.1875 C-78.39660056 18.49722347 -76.24739033 17.29975174 -73.0625 16.375 C-68.5980168 16.0082347 -64.16310378 16.09294499 -59.6875 16.1875 C-57.86798828 16.20780273 -57.86798828 16.20780273 -56.01171875 16.22851562 C-53.02818794 16.26375418 -50.04557542 16.31302475 -47.0625 16.375 C-46.7325 15.715 -46.4025 15.055 -46.0625 14.375 C-34.23585457 -1.92476061 -19.16072012 -10.16691272 0 0 Z M-26.0625 17.375 C-28.78913792 21.81662572 -28.72724542 26.31144537 -28.0625 31.375 C-26.28872661 34.52837491 -24.86587044 35.8840514 -21.8125 37.75 C-16.73457907 38.90407294 -12.63924418 38.33475732 -8.1875 35.625 C-5.40353554 32.67727292 -4.13800654 30.56024821 -3.99609375 26.453125 C-4.2492398 22.37210378 -4.81232204 20.67649652 -7.5 17.4375 C-13.00881841 13.00357299 -20.48631703 12.64369324 -26.0625 17.375 Z ' fill='%23101123' transform='translate(106.0625,144.625)'/%3E%3Cpath d='M0 0 C0.63679687 0.37382813 1.27359375 0.74765625 1.9296875 1.1328125 C6.93406678 4.37599392 11.28093544 8.63641067 12.55908203 14.61523438 C12.77733643 15.79569336 12.77733643 15.79569336 13 17 C13.8470752 16.97905273 14.69415039 16.95810547 15.56689453 16.93652344 C18.73140393 16.86805945 21.89553391 16.81806013 25.06054688 16.78027344 C26.42623368 16.76024681 27.79183569 16.73301668 29.15722656 16.69824219 C31.12787102 16.64933568 33.09915983 16.62908653 35.0703125 16.609375 C36.84559326 16.5779541 36.84559326 16.5779541 38.65673828 16.54589844 C42.69495048 17.09439228 44.84089889 18.476239 48 21 C49.66426454 24.32852908 49.38357035 27.65750376 48.375 31.1875 C46.33410056 33.87777653 44.18489033 35.07524826 41 36 C36.5355168 36.3667653 32.10060378 36.28205501 27.625 36.1875 C25.80548828 36.16719727 25.80548828 36.16719727 23.94921875 36.14648438 C20.96568794 36.11124582 17.98307542 36.06197525 15 36 C14.67 36.66 14.34 37.32 14 38 C7.33946708 47.17970297 0.59260619 54.76283038 -11 57 C-19.04026751 57.99546169 -26.60916054 56.01171331 -33.30078125 51.421875 C-37.67041305 47.76817157 -40.89240023 43.75279964 -44 39 C-44.66 38.01 -45.32 37.02 -46 36 C-47.89744155 35.56350882 -47.89744155 35.56350882 -50.1104126 35.65942383 C-50.97114883 35.65963531 -51.83188507 35.6598468 -52.71870422 35.6600647 C-53.66521347 35.67556366 -54.61172272 35.69106262 -55.58691406 35.70703125 C-56.58218613 35.71141205 -57.57745819 35.71579285 -58.60289001 35.7203064 C-60.76972133 35.73174493 -62.93652435 35.75011623 -65.1032486 35.77450562 C-68.53281752 35.81269143 -71.96203962 35.83231659 -75.39178467 35.84692383 C-83.91393847 35.88711209 -92.43576483 35.9595822 -100.95770264 36.03112793 C-108.14973846 36.09031968 -115.34165069 36.13725158 -122.53386688 36.16781616 C-125.9119827 36.18726315 -129.28959257 36.22479451 -132.6675415 36.26293945 C-134.74352579 36.27384014 -136.81951474 36.28389494 -138.89550781 36.29296875 C-139.83392014 36.30846771 -140.77233246 36.32396667 -141.73918152 36.3399353 C-146.92365341 36.34119267 -150.5163138 35.91367686 -155 33 C-156.78279682 30.64994965 -157.00113938 28.99234991 -157.4375 26.0625 C-156.85131947 21.9592363 -155.12521724 20.6043477 -152 18 C-149.669801 16.8349005 -148.33000001 16.87667849 -145.73532104 16.87974548 C-144.84067139 16.87837082 -143.94602173 16.87699615 -143.02426147 16.87557983 C-142.04027374 16.87917511 -141.05628601 16.88277039 -140.04248047 16.88647461 C-139.00830994 16.88632858 -137.9741394 16.88618256 -136.90863037 16.8860321 C-133.47812834 16.88673076 -130.04768009 16.89452099 -126.6171875 16.90234375 C-124.24350006 16.9042081 -121.86981223 16.90563192 -119.49612427 16.90663147 C-113.23910465 16.91045534 -106.98210813 16.92028453 -100.72509766 16.93133545 C-94.3440787 16.94155236 -87.96305602 16.94612969 -81.58203125 16.95117188 C-69.05467763 16.9619069 -56.52734004 16.97879039 -44 17 C-43.86134521 16.22132568 -43.72269043 15.44265137 -43.57983398 14.64038086 C-42.33020442 8.94996247 -38.0418743 4.50635205 -33.453125 1.12109375 C-22.86221973 -5.38071939 -10.9798742 -6.58792452 0 0 Z M-25.8125 18.6875 C-27.5301405 22.03237887 -28.1147158 25.27890621 -28 29 C-26.7996613 32.53433061 -25.66380195 34.41429239 -22.875 36.875 C-17.82982174 38.84920019 -13.05385737 38.87398186 -8.0625 36.75 C-5.23899542 34.35429915 -4.17754848 32.26967806 -3.6640625 28.59765625 C-3.59931141 24.3953108 -3.59223539 21.72491486 -5.6875 18 C-8.82969857 15.28242286 -11.33597167 14.21333697 -15.4375 13.6875 C-19.61194457 14.19657861 -22.74460512 15.83118408 -25.8125 18.6875 Z ' fill='%23101123' transform='translate(182,59)'/%3E%3Cpath d='M0 0 C34.65 0 69.3 0 105 0 C105 0.33 105 0.66 105 1 C70.35 1.33 35.7 1.66 0 2 C0 1.34 0 0.68 0 0 Z ' fill='%23111123' transform='translate(119,181)'/%3E%3Cpath d='M0 0 C0.495 0.99 0.495 0.99 1 2 C-33.65 2 -68.3 2 -104 2 C-104 1.67 -104 1.34 -104 1 C-52.52 0.505 -52.52 0.505 0 0 Z ' fill='%23111123' transform='translate(136,73)'/%3E%3Cpath d='M0 0 C9.24 0 18.48 0 28 0 C28 0.33 28 0.66 28 1 C18.76 1 9.52 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23111123' transform='translate(32,181)'/%3E%3Cpath d='M0 0 C9.24 0 18.48 0 28 0 C28 0.33 28 0.66 28 1 C18.76 1 9.52 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23111123' transform='translate(196,74)'/%3E%3Cpath d='M0 0 C3.63 0 7.26 0 11 0 C11 0.33 11 0.66 11 1 C7.37 1 3.74 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(84,202)'/%3E%3Cpath d='M0 0 C3.63 0 7.26 0 11 0 C11 0.33 11 0.66 11 1 C7.37 1 3.74 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(161,53)'/%3E%3Cpath d='M0 0 C2.31 0 4.62 0 7 0 C7 0.33 7 0.66 7 1 C4.69 1 2.38 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(86,138)'/%3E%3Cpath d='M0 0 C2.31 0 4.62 0 7 0 C7 0.33 7 0.66 7 1 C4.69 1 2.38 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(163,117)'/%3E%3Cpath d='M0 0 C1.65 0 3.3 0 5 0 C5 0.33 5 0.66 5 1 C3.35 1 1.7 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(87,181)'/%3E%3Cpath d='M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z ' fill='%23101123' transform='translate(23,168)'/%3E%3Cpath d='M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z ' fill='%23101123' transform='translate(232,168)'/%3E%3Cpath d='M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z ' fill='%23101123' transform='translate(23,83)'/%3E%3Cpath d='M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z ' fill='%23101223' transform='translate(232,83)'/%3E%3Cpath d='M0 0 C1.65 0 3.3 0 5 0 C5 0.33 5 0.66 5 1 C3.35 1 1.7 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(164,74)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(96,201)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(80,201)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C0.66 0 1.32 0 2 0 C1.67 0.66 1.34 1.32 1 2 C0.67 1.34 0.34 0.68 0 0 Z ' fill='%23101123' transform='translate(96,162)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(223,160)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(91,160)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(85,160)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(30,160)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(95,139)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(81,139)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(172,116)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23111223' transform='translate(158,116)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(223,95)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23111123' transform='translate(168,95)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(162,95)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(30,95)'/%3E%3Cpath d='M0 0 C0.66 0.66 1.32 1.32 2 2 C1.34 2 0.68 2 0 2 C0 1.34 0 0.68 0 0 Z ' fill='%23101223' transform='translate(158,92)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(173,54)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(100,200)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(77,200)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(102,199)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111223' transform='translate(75,199)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(104,198)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(107,196)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(69,195)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111124' transform='translate(93,180)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(84,180)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(95,179)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(82,179)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(109,146)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(105,143)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(74,142)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111223' transform='translate(101,141)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(76,141)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111224' transform='translate(99,140)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(78,140)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(176,115)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(155,115)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(178,114)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(153,114)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101224' transform='translate(180,113)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111124' transform='translate(151,113)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(149,112)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(145,109)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(172,76)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(159,76)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(170,75)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(161,75)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(185,60)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(147,59)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(150,57)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(179,56)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(152,56)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(177,55)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(154,55)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(157,54)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101122' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3C/svg%3E");
+}
+
+.wz-filters-list-top-wrapper .wizzy-filters-button:after {
+    content: "";
+    width: 16px;
+    height: 16px;
+    margin-top: 6px;
+    margin-right: 10px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800px' height='800px' viewBox='0 0 24 24'%3E%3Crect x='0' fill='none' width='24' height='24'/%3E%3Cg%3E%3Cpath d='M7 10l5 5 5-5'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.wz-filters-list-top-wrapper .wizzy-filters-desktop-entry.sort {
+    width: fit-content;
+    height: 40px;
+}
+
+.wz-filters-list-top-wrapper .wizzy-filters-button.sort-btn {
+    content: "";
+    width: 16px;
+    height: 16px;
+    margin-top: 0px;
+    margin-right: 5px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='svg-icon' style='width: 1em; height: 1em;vertical-align: middle;fill: currentColor;overflow: hidden;' viewBox='0 0 1024 1024' version='1.1'%3E%3Cpath d='M524.545 111.846L795.47 454.069c5.485 6.928 4.315 16.99-2.613 22.476a16 16 0 0 1-9.932 3.455H208l291.455-368.154c5.485-6.928 15.548-8.098 22.476-2.614a16 16 0 0 1 2.614 2.614z'/%3E%3Cpath d='M524.545 914.154L816 546H241.074c-8.837 0-16 7.163-16 16a16 16 0 0 0 3.455 9.931l270.926 342.223c5.485 6.928 15.548 8.098 22.476 2.614a16 16 0 0 0 2.614-2.614z'/%3E%3C/svg%3E");
+}
+
+@media (min-width: 768px) {
+    .wizzy-search-wrapper .wizzy-search-results-wrapper {
+        display: flex;
+        gap: 30px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-mobile-filter-button {
+        display: none;
+    }
+
+    .wz-filters-list-top-wrapper .swiper-container .facet-slide {
+        margin-right: 8px !important;
+    }
+
+    .wizzy-common-select-container .wizzy-common-select-options {
+        border-radius: 8px;
+        border: 0.8px solid #e7e7e7;
+        background: #fff;
+        box-shadow: 0 8px 12px 6px #0f0f0f0a;
+        padding: 8px 16px;
+        min-width: 200px;
+    }
+
+    .wizzy-common-select-container .wizzy-common-select-options .wizzy-common-select-option {
+        background: none;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 36px;
+        color: #0f0f0f;
+        border: none;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        border-bottom: 0.5px solid #e7e7e7;
+    }
+
+    .wizzy-common-select-container .wizzy-common-select-options .wizzy-common-select-option:hover {
+        color: #ff6d1f;
+        background: none;
+    }
+
+    .wizzy-search-empty-results-wrapper .wizzy-empty-results-content p {
+        margin: 16px 0 20px 0;
+        text-align: center;
+    }
+}
+
+/* @media (max-width: 768px) { */
+@media (max-width: 767px) {
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-filters-header {
+        position: fixed;
+        margin: 0 12px;
+        padding: 28px 0 12px;
+        /* top: 125px;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px; */
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-search-filters-left-wrapper {
+        position: fixed;
+        /* top: 125px; */
+        height: 100%;
+        /* border-top-left-radius: 20px;
+        border-top-right-radius: 20px; */
+    }
+
+    .wizzy-filters-overlay .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-filters-close-btn {
+        display: block !important;
+        /* top: 75px; */
+        padding: 15px;
+    }
+
+    .wz-filters-list-top-wrapper .wizzy-search-filters-drawer-button.filter-btn {
+        margin-left: 10px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-filters-top .wizzy-filters-facet-block {
+        margin-bottom: 0;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-filters-left .wizzy-filters-close-btn {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='svg-icon' style='width: 1em; height: 1em;vertical-align: middle;fill: currentColor;overflow: hidden;' viewBox='0 0 1024 1024' version='1.1'%3E%3Cpath d='M602.512147 511.99738l402.747939-402.747939a63.999673 63.999673 0 0 0-90.509537-90.509537L512.00261 421.487843 109.254671 18.749904a63.999673 63.999673 0 0 0-90.509537 90.509537L421.493073 511.99738 18.755134 914.745319a63.999673 63.999673 0 0 0 90.509537 90.509537L512.00261 602.506917l402.747939 402.747939a63.999673 63.999673 0 0 0 90.509537-90.509537z'/%3E%3C/svg%3E");
+        background-size: 50%;
+    }
+
+    .wz-filters-list-top-wrapper .swiper-container .facet-slide {
+        margin-right: 4px !important;
+    }
+
+    .wizzy-common-select-container .wizzy-common-select-selector {
+        padding: 4px 10px;
+        padding-left: 22px !important;
+        background-size: 8px !important;
+        font-size: 14px;
+        height: 36px;
+        font-weight: 400;
+    }
+}
+
+.wz-filters-list-top-wrapper .swiper-wrapper.wizzy-filters-facet-block {
+    display: flex !important;
+}
+
+.wz-filters-list-top-wrapper .swiper-slide li.wizzy-facet-list-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: #ffffff;
+    padding: 3px 14px;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    font-size: 14px;
+    list-style: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+    white-space: nowrap;
+}
+
+.wz-filters-list-top-wrapper .swiper-slide li.wizzy-facet-list-item:hover {
+    background: #f5f5f5;
+}
+
+.wz-filters-list-top-wrapper .swiper-slide li.wizzy-facet-list-item.active,
+.wz-filters-list-top-wrapper .swiper-slide li.wizzy-facet-list-item.active .facet-item-label-value {
+    background: #ffede8;
+    color: #ff6d1f;
+    border-color: #ff6d1f !important;
+}
+
+.wz-filters-list-top-wrapper .wizzy-facet-list-item-checkbox-input {
+    display: none !important;
+}
+
+.wz-filters-list-top-wrapper .checkbox-indicator {
+    width: 16px;
+    height: 16px;
+    border: 1.5px solid #dcdcdc;
+    border-radius: 4px;
+    background: #fff;
+    margin-right: 4px;
+    position: relative;
+    display: none !important;
+}
+
+.wz-filters-list-top-wrapper .wizzy-facet-list-item.active .checkbox-indicator {
+    background: #ff7a00;
+    border-color: #ff7a00;
+}
+
+.wz-filters-list-top-wrapper .wizzy-facet-list-item.active .checkbox-indicator::after {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 1px;
+    width: 5px;
+    height: 9px;
+    border: solid #fff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.wz-filters-list-top-wrapper .wizzy-facet-list-item-count {
+    display: none;
+}
+
+.wz-filters-list-top-wrapper .wizzy-facet-list-item.active .wizzy-facet-list-item-label {
+    border: unset !important;
+    background: transparent !important;
+}
+
+/* @media (min-width: 769px){
+    .wz-filters-list-top-wrapper .wizzy-search-filters-drawer-button {
+        margin-right: 10px;
+        margin-top: 2px;
+    }
+    .wz-filters-list-top-wrapper .wizzy-filters-desktop-entry {
+        color: #000;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1.5;
+        text-transform: capitalize;
+        padding: 0 4px;
+        border-radius: 7.446px;
+        border: .993px solid #D5D6D7;
+        background: #f5f5f5;
+        height: 31px;
+        background: white;
+    }
+    .wz-filters-list-top-wrapper .wizzy-filters-button {
+        content: "";
+        width: 16px;
+        height: 16px;
+        margin-top: 6px;
+        margin-right: 10px;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' version='1.1' width='256' height='256'%3E%3Cpath d='M0 0 C5.69699204 4.60607867 10.32983202 9.48667225 12.9375 16.375 C14.22709625 16.36833817 15.5166925 16.36167633 16.84536743 16.35481262 C28.99900787 16.29399568 41.15261742 16.24902446 53.3063755 16.21956348 C59.55473803 16.20390814 65.80297771 16.18267192 72.05126953 16.14868164 C78.08129458 16.11608402 84.11120147 16.098146 90.14130783 16.09036827 C92.44180537 16.08482553 94.74229645 16.07400197 97.04274368 16.05780983 C100.26512882 16.03603065 103.48702575 16.03303334 106.70947266 16.03442383 C107.66037781 16.023638 108.61128296 16.01285217 109.59100342 16.0017395 C114.79674018 16.02604374 118.43805321 16.44732621 122.9375 19.375 C124.72029682 21.72505035 124.93863938 23.38265009 125.375 26.3125 C124.78881947 30.4157637 123.06271724 31.7706523 119.9375 34.375 C117.607301 35.5400995 116.26750001 35.49832151 113.67282104 35.49525452 C112.77817139 35.49662918 111.88352173 35.49800385 110.96176147 35.49942017 C109.97777374 35.49582489 108.99378601 35.49222961 107.97998047 35.48852539 C106.94580994 35.48867142 105.9116394 35.48881744 104.84613037 35.4889679 C101.41562834 35.48826924 97.98518009 35.48047901 94.5546875 35.47265625 C92.18100006 35.4707919 89.80731223 35.46936808 87.43362427 35.46836853 C81.17660465 35.46454466 74.91960813 35.45471547 68.66259766 35.44366455 C62.2815787 35.43344764 55.90055602 35.42887031 49.51953125 35.42382812 C36.99217763 35.4130931 24.46484004 35.39620961 11.9375 35.375 C11.79884521 36.15367432 11.66019043 36.93234863 11.51733398 37.73461914 C10.26770442 43.42503753 5.9793743 47.86864795 1.390625 51.25390625 C-6.78905462 56.27545513 -13.45354527 57.18797854 -23.0625 56.375 C-26.36546298 55.4638378 -29.13141937 54.13364838 -32.0625 52.375 C-32.69929688 52.00117188 -33.33609375 51.62734375 -33.9921875 51.2421875 C-38.99656678 47.99900608 -43.34343544 43.73858933 -44.62158203 37.75976562 C-44.76708496 36.97279297 -44.91258789 36.18582031 -45.0625 35.375 C-45.9095752 35.39594727 -46.75665039 35.41689453 -47.62939453 35.43847656 C-50.79390393 35.50694055 -53.95803391 35.55693987 -57.12304688 35.59472656 C-58.48873368 35.61475319 -59.85433569 35.64198332 -61.21972656 35.67675781 C-63.19037102 35.72566432 -65.16165983 35.74591347 -67.1328125 35.765625 C-68.31633301 35.78657227 -69.49985352 35.80751953 -70.71923828 35.82910156 C-74.75745048 35.28060772 -76.90339889 33.898761 -80.0625 31.375 C-81.72676454 28.04647092 -81.44607035 24.71749624 -80.4375 21.1875 C-78.39660056 18.49722347 -76.24739033 17.29975174 -73.0625 16.375 C-68.5980168 16.0082347 -64.16310378 16.09294499 -59.6875 16.1875 C-57.86798828 16.20780273 -57.86798828 16.20780273 -56.01171875 16.22851562 C-53.02818794 16.26375418 -50.04557542 16.31302475 -47.0625 16.375 C-46.7325 15.715 -46.4025 15.055 -46.0625 14.375 C-34.23585457 -1.92476061 -19.16072012 -10.16691272 0 0 Z M-26.0625 17.375 C-28.78913792 21.81662572 -28.72724542 26.31144537 -28.0625 31.375 C-26.28872661 34.52837491 -24.86587044 35.8840514 -21.8125 37.75 C-16.73457907 38.90407294 -12.63924418 38.33475732 -8.1875 35.625 C-5.40353554 32.67727292 -4.13800654 30.56024821 -3.99609375 26.453125 C-4.2492398 22.37210378 -4.81232204 20.67649652 -7.5 17.4375 C-13.00881841 13.00357299 -20.48631703 12.64369324 -26.0625 17.375 Z ' fill='%23101123' transform='translate(106.0625,144.625)'/%3E%3Cpath d='M0 0 C0.63679687 0.37382813 1.27359375 0.74765625 1.9296875 1.1328125 C6.93406678 4.37599392 11.28093544 8.63641067 12.55908203 14.61523438 C12.77733643 15.79569336 12.77733643 15.79569336 13 17 C13.8470752 16.97905273 14.69415039 16.95810547 15.56689453 16.93652344 C18.73140393 16.86805945 21.89553391 16.81806013 25.06054688 16.78027344 C26.42623368 16.76024681 27.79183569 16.73301668 29.15722656 16.69824219 C31.12787102 16.64933568 33.09915983 16.62908653 35.0703125 16.609375 C36.84559326 16.5779541 36.84559326 16.5779541 38.65673828 16.54589844 C42.69495048 17.09439228 44.84089889 18.476239 48 21 C49.66426454 24.32852908 49.38357035 27.65750376 48.375 31.1875 C46.33410056 33.87777653 44.18489033 35.07524826 41 36 C36.5355168 36.3667653 32.10060378 36.28205501 27.625 36.1875 C25.80548828 36.16719727 25.80548828 36.16719727 23.94921875 36.14648438 C20.96568794 36.11124582 17.98307542 36.06197525 15 36 C14.67 36.66 14.34 37.32 14 38 C7.33946708 47.17970297 0.59260619 54.76283038 -11 57 C-19.04026751 57.99546169 -26.60916054 56.01171331 -33.30078125 51.421875 C-37.67041305 47.76817157 -40.89240023 43.75279964 -44 39 C-44.66 38.01 -45.32 37.02 -46 36 C-47.89744155 35.56350882 -47.89744155 35.56350882 -50.1104126 35.65942383 C-50.97114883 35.65963531 -51.83188507 35.6598468 -52.71870422 35.6600647 C-53.66521347 35.67556366 -54.61172272 35.69106262 -55.58691406 35.70703125 C-56.58218613 35.71141205 -57.57745819 35.71579285 -58.60289001 35.7203064 C-60.76972133 35.73174493 -62.93652435 35.75011623 -65.1032486 35.77450562 C-68.53281752 35.81269143 -71.96203962 35.83231659 -75.39178467 35.84692383 C-83.91393847 35.88711209 -92.43576483 35.9595822 -100.95770264 36.03112793 C-108.14973846 36.09031968 -115.34165069 36.13725158 -122.53386688 36.16781616 C-125.9119827 36.18726315 -129.28959257 36.22479451 -132.6675415 36.26293945 C-134.74352579 36.27384014 -136.81951474 36.28389494 -138.89550781 36.29296875 C-139.83392014 36.30846771 -140.77233246 36.32396667 -141.73918152 36.3399353 C-146.92365341 36.34119267 -150.5163138 35.91367686 -155 33 C-156.78279682 30.64994965 -157.00113938 28.99234991 -157.4375 26.0625 C-156.85131947 21.9592363 -155.12521724 20.6043477 -152 18 C-149.669801 16.8349005 -148.33000001 16.87667849 -145.73532104 16.87974548 C-144.84067139 16.87837082 -143.94602173 16.87699615 -143.02426147 16.87557983 C-142.04027374 16.87917511 -141.05628601 16.88277039 -140.04248047 16.88647461 C-139.00830994 16.88632858 -137.9741394 16.88618256 -136.90863037 16.8860321 C-133.47812834 16.88673076 -130.04768009 16.89452099 -126.6171875 16.90234375 C-124.24350006 16.9042081 -121.86981223 16.90563192 -119.49612427 16.90663147 C-113.23910465 16.91045534 -106.98210813 16.92028453 -100.72509766 16.93133545 C-94.3440787 16.94155236 -87.96305602 16.94612969 -81.58203125 16.95117188 C-69.05467763 16.9619069 -56.52734004 16.97879039 -44 17 C-43.86134521 16.22132568 -43.72269043 15.44265137 -43.57983398 14.64038086 C-42.33020442 8.94996247 -38.0418743 4.50635205 -33.453125 1.12109375 C-22.86221973 -5.38071939 -10.9798742 -6.58792452 0 0 Z M-25.8125 18.6875 C-27.5301405 22.03237887 -28.1147158 25.27890621 -28 29 C-26.7996613 32.53433061 -25.66380195 34.41429239 -22.875 36.875 C-17.82982174 38.84920019 -13.05385737 38.87398186 -8.0625 36.75 C-5.23899542 34.35429915 -4.17754848 32.26967806 -3.6640625 28.59765625 C-3.59931141 24.3953108 -3.59223539 21.72491486 -5.6875 18 C-8.82969857 15.28242286 -11.33597167 14.21333697 -15.4375 13.6875 C-19.61194457 14.19657861 -22.74460512 15.83118408 -25.8125 18.6875 Z ' fill='%23101123' transform='translate(182,59)'/%3E%3Cpath d='M0 0 C34.65 0 69.3 0 105 0 C105 0.33 105 0.66 105 1 C70.35 1.33 35.7 1.66 0 2 C0 1.34 0 0.68 0 0 Z ' fill='%23111123' transform='translate(119,181)'/%3E%3Cpath d='M0 0 C0.495 0.99 0.495 0.99 1 2 C-33.65 2 -68.3 2 -104 2 C-104 1.67 -104 1.34 -104 1 C-52.52 0.505 -52.52 0.505 0 0 Z ' fill='%23111123' transform='translate(136,73)'/%3E%3Cpath d='M0 0 C9.24 0 18.48 0 28 0 C28 0.33 28 0.66 28 1 C18.76 1 9.52 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23111123' transform='translate(32,181)'/%3E%3Cpath d='M0 0 C9.24 0 18.48 0 28 0 C28 0.33 28 0.66 28 1 C18.76 1 9.52 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23111123' transform='translate(196,74)'/%3E%3Cpath d='M0 0 C3.63 0 7.26 0 11 0 C11 0.33 11 0.66 11 1 C7.37 1 3.74 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(84,202)'/%3E%3Cpath d='M0 0 C3.63 0 7.26 0 11 0 C11 0.33 11 0.66 11 1 C7.37 1 3.74 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(161,53)'/%3E%3Cpath d='M0 0 C2.31 0 4.62 0 7 0 C7 0.33 7 0.66 7 1 C4.69 1 2.38 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(86,138)'/%3E%3Cpath d='M0 0 C2.31 0 4.62 0 7 0 C7 0.33 7 0.66 7 1 C4.69 1 2.38 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(163,117)'/%3E%3Cpath d='M0 0 C1.65 0 3.3 0 5 0 C5 0.33 5 0.66 5 1 C3.35 1 1.7 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(87,181)'/%3E%3Cpath d='M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z ' fill='%23101123' transform='translate(23,168)'/%3E%3Cpath d='M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z ' fill='%23101123' transform='translate(232,168)'/%3E%3Cpath d='M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z ' fill='%23101123' transform='translate(23,83)'/%3E%3Cpath d='M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z ' fill='%23101223' transform='translate(232,83)'/%3E%3Cpath d='M0 0 C1.65 0 3.3 0 5 0 C5 0.33 5 0.66 5 1 C3.35 1 1.7 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(164,74)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(96,201)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(80,201)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C0.66 0 1.32 0 2 0 C1.67 0.66 1.34 1.32 1 2 C0.67 1.34 0.34 0.68 0 0 Z ' fill='%23101123' transform='translate(96,162)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(223,160)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(91,160)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(85,160)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(30,160)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(95,139)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(81,139)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(172,116)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23111223' transform='translate(158,116)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(223,95)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23111123' transform='translate(168,95)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(162,95)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(30,95)'/%3E%3Cpath d='M0 0 C0.66 0.66 1.32 1.32 2 2 C1.34 2 0.68 2 0 2 C0 1.34 0 0.68 0 0 Z ' fill='%23101223' transform='translate(158,92)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(173,54)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(100,200)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(77,200)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(102,199)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111223' transform='translate(75,199)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(104,198)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(107,196)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(69,195)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111124' transform='translate(93,180)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(84,180)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(95,179)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(82,179)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(109,146)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(105,143)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(74,142)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111223' transform='translate(101,141)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(76,141)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111224' transform='translate(99,140)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(78,140)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(176,115)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(155,115)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(178,114)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(153,114)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101224' transform='translate(180,113)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111124' transform='translate(151,113)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(149,112)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(145,109)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(172,76)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(159,76)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(170,75)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(161,75)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(185,60)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(147,59)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(150,57)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(179,56)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(152,56)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(177,55)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(154,55)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(157,54)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101122' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3C/svg%3E");
+    }
+    .wz-filters-list-top-wrapper .wizzy-filters-button:after {
+        content: "";
+        width: 16px;
+        height: 16px;
+        margin-top: 6px;
+        margin-right: 10px;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800px' height='800px' viewBox='0 0 24 24'%3E%3Crect x='0' fill='none' width='24' height='24'/%3E%3Cg%3E%3Cpath d='M7 10l5 5 5-5'/%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .wz-filters-list-top-wrapper .wizzy-filters-button.sort-btn {
+        content: "";
+        width: 16px;
+        height: 16px;
+        margin-top: 6px;
+        margin-right: 5px;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='svg-icon' style='width: 1em; height: 1em;vertical-align: middle;fill: currentColor;overflow: hidden;' viewBox='0 0 1024 1024' version='1.1'%3E%3Cpath d='M524.545 111.846L795.47 454.069c5.485 6.928 4.315 16.99-2.613 22.476a16 16 0 0 1-9.932 3.455H208l291.455-368.154c5.485-6.928 15.548-8.098 22.476-2.614a16 16 0 0 1 2.614 2.614z'/%3E%3Cpath d='M524.545 914.154L816 546H241.074c-8.837 0-16 7.163-16 16a16 16 0 0 0 3.455 9.931l270.926 342.223c5.485 6.928 15.548 8.098 22.476 2.614a16 16 0 0 0 2.614-2.614z'/%3E%3C/svg%3E");
+    }
+} */
+
+.wizzy-search-wrapper .wizzy-search-filters-left .facet-search-wrapper .facet-head-search-input {
+    bottom: 0px;
+    height: 27px;
+    min-height: 27px;
+    max-height: 27px;
+}
+
+/* /////////////////// LEFT PANEL CSS FOR SLP /////////////////// */
+
+.wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-head {
+    display: none;
+}
+
+.wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .facet-search-wrapper {
+    display: none;
+}
+
+.wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list {
+    margin: 0px;
+    padding: 0px;
+}
+
+.wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item-checkbox-input {
+    display: none;
+}
+
+.wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item-count {
+    display: none;
+}
+
+.wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item.active {
+    background: #fff2e2;
+}
+
+.wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item .wizzy-facet-list-item-label {
+    border: unset !important;
+}
+
+@media (min-width: 768px) {
+    .wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item.active {
+        order: -1;
+    }
+
+    .wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item {
+        height: 70px;
+        display: flex !important;
+        align-items: center;
+        border-bottom: 1px solid #dfdfdf;
+        padding: 10px 10px 10px 16px;
+        margin: 0;
+        gap: 20px;
+        cursor: pointer;
+        background: unset;
+        width: 100%;
+        border-radius: 0;
+        border-top: 0;
+        border-left: 0;
+        border-right: 0px;
+    }
+
+    .wz-filters-list-top-wrapper .plp_left_side.mobile {
+        display: none;
+    }
+
+    .wizzy-search-results-wrapper .plp_left_side.desktop {
+        /* margin-top: 50px; */
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-filters-top .wizzy-filters-facet-block {
+        z-index: 10;
+    }
+
+    .wz-filters-list-top-wrapper .col_fil_top {
+        overflow: unset !important;
+    }
+
+    .wz-filters-list-top-wrapper .swiper-container {
+        overflow: unset !important;
+    }
+}
+
+@media (max-width: 766px) {
+    .wizzy-search-results-wrapper .plp_left_side.desktop {
+        display: none;
+    }
+}
+
+/* @media (max-width: 768px) { */
+@media (max-width: 767px) {
+    .wizzy-search-results-wrapper .plp_left_side {
+        flex: 0 0 22%;
+        width: 22% !important;
+        margin-top: 55px;
+    }
+
+    .wizzy-search-results-wrapper .wizzy-search-results-container {
+        width: 100% !important;
+    }
+
+    .wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item {
+        display: flex;
+        align-items: center;
+        position: relative;
+        margin-bottom: 0px;
+        align-items: baseline;
+        max-width: 64px;
+        margin-left: 10px;
+    }
+
+    .wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item:last-child {
+        padding-right: 10px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-results-container .wizzy-search-results .wizzy-search-results-list .wizzy-result-product .mob_plp_btn {
+        position: absolute;
+        top: -35px;
+    }
+
+    .wz-filters-list-top-wrapper .plp_left_side.mobile .wizzy-filters-facet-block .wizzy-facet-body {
+        scrollbar-width: none;
+    }
+
+    .wz-filters-list-top-wrapper.fixedplp_top_rsidebar .plp_left_side.mobile {
+        display: none;
+    }
+}
+
+.wz-filters-list-top-wrapper .plp_left_side.mobile {
+    position: relative;
+    /* border-bottom: 1px solid #ddd; */
+    z-index: 30;
+    top: 0px;
+    margin-top: 0px;
+    padding-top: 0px;
+    height: max-content;
+    width: 100% !important;
+}
+
+.wz-filters-list-top-wrapper .plp_left_side.mobile .wizzy-filters-facet-block {
+    width: 100%;
+}
+
+.wz-filters-list-top-wrapper .plp_left_side.mobile .wizzy-filters-facet-block .wizzy-facet-body {
+    display: block;
+    margin-bottom: 0px;
+}
+
+.wz-filters-list-top-wrapper .plp_left_side.mobile .wizzy-filters-facet-block .wizzy-facet-body .wizzy-facet-list {
+    display: flex;
+}
+
+.wz-filters-list-top-wrapper .plp_left_side.mobile .wizzy-filters-facet-block .toggle-button {
+    display: none;
+}
+
+.wz-filters-list-top-wrapper .wizzy-filters-desktop-entry.active {
+    background: #ffede8;
+    color: #ff6d1f;
+    border-color: #ff6d1f;
+    background-image: url("/cdn/shop/files/Filters-selected.svg?v=1765524650") !important;
+}
+
+.wz-filters-list-top-wrapper .wizzy-filters-desktop-entry.active .wizzy-filters-button {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' version='1.1' width='256' height='256' style='&%2310;'%3E%3Cpath d='M0 0 C5.69699204 4.60607867 10.32983202 9.48667225 12.9375 16.375 C14.22709625 16.36833817 15.5166925 16.36167633 16.84536743 16.35481262 C28.99900787 16.29399568 41.15261742 16.24902446 53.3063755 16.21956348 C59.55473803 16.20390814 65.80297771 16.18267192 72.05126953 16.14868164 C78.08129458 16.11608402 84.11120147 16.098146 90.14130783 16.09036827 C92.44180537 16.08482553 94.74229645 16.07400197 97.04274368 16.05780983 C100.26512882 16.03603065 103.48702575 16.03303334 106.70947266 16.03442383 C107.66037781 16.023638 108.61128296 16.01285217 109.59100342 16.0017395 C114.79674018 16.02604374 118.43805321 16.44732621 122.9375 19.375 C124.72029682 21.72505035 124.93863938 23.38265009 125.375 26.3125 C124.78881947 30.4157637 123.06271724 31.7706523 119.9375 34.375 C117.607301 35.5400995 116.26750001 35.49832151 113.67282104 35.49525452 C112.77817139 35.49662918 111.88352173 35.49800385 110.96176147 35.49942017 C109.97777374 35.49582489 108.99378601 35.49222961 107.97998047 35.48852539 C106.94580994 35.48867142 105.9116394 35.48881744 104.84613037 35.4889679 C101.41562834 35.48826924 97.98518009 35.48047901 94.5546875 35.47265625 C92.18100006 35.4707919 89.80731223 35.46936808 87.43362427 35.46836853 C81.17660465 35.46454466 74.91960813 35.45471547 68.66259766 35.44366455 C62.2815787 35.43344764 55.90055602 35.42887031 49.51953125 35.42382812 C36.99217763 35.4130931 24.46484004 35.39620961 11.9375 35.375 C11.79884521 36.15367432 11.66019043 36.93234863 11.51733398 37.73461914 C10.26770442 43.42503753 5.9793743 47.86864795 1.390625 51.25390625 C-6.78905462 56.27545513 -13.45354527 57.18797854 -23.0625 56.375 C-26.36546298 55.4638378 -29.13141937 54.13364838 -32.0625 52.375 C-32.69929688 52.00117188 -33.33609375 51.62734375 -33.9921875 51.2421875 C-38.99656678 47.99900608 -43.34343544 43.73858933 -44.62158203 37.75976562 C-44.76708496 36.97279297 -44.91258789 36.18582031 -45.0625 35.375 C-45.9095752 35.39594727 -46.75665039 35.41689453 -47.62939453 35.43847656 C-50.79390393 35.50694055 -53.95803391 35.55693987 -57.12304688 35.59472656 C-58.48873368 35.61475319 -59.85433569 35.64198332 -61.21972656 35.67675781 C-63.19037102 35.72566432 -65.16165983 35.74591347 -67.1328125 35.765625 C-68.31633301 35.78657227 -69.49985352 35.80751953 -70.71923828 35.82910156 C-74.75745048 35.28060772 -76.90339889 33.898761 -80.0625 31.375 C-81.72676454 28.04647092 -81.44607035 24.71749624 -80.4375 21.1875 C-78.39660056 18.49722347 -76.24739033 17.29975174 -73.0625 16.375 C-68.5980168 16.0082347 -64.16310378 16.09294499 -59.6875 16.1875 C-57.86798828 16.20780273 -57.86798828 16.20780273 -56.01171875 16.22851562 C-53.02818794 16.26375418 -50.04557542 16.31302475 -47.0625 16.375 C-46.7325 15.715 -46.4025 15.055 -46.0625 14.375 C-34.23585457 -1.92476061 -19.16072012 -10.16691272 0 0 Z M-26.0625 17.375 C-28.78913792 21.81662572 -28.72724542 26.31144537 -28.0625 31.375 C-26.28872661 34.52837491 -24.86587044 35.8840514 -21.8125 37.75 C-16.73457907 38.90407294 -12.63924418 38.33475732 -8.1875 35.625 C-5.40353554 32.67727292 -4.13800654 30.56024821 -3.99609375 26.453125 C-4.2492398 22.37210378 -4.81232204 20.67649652 -7.5 17.4375 C-13.00881841 13.00357299 -20.48631703 12.64369324 -26.0625 17.375 Z ' fill='%23101123' transform='translate(106.0625,144.625)' style='&%2310; fill: %23FF6D1F;&%2310;'/%3E%3Cpath d='M0 0 C0.63679687 0.37382813 1.27359375 0.74765625 1.9296875 1.1328125 C6.93406678 4.37599392 11.28093544 8.63641067 12.55908203 14.61523438 C12.77733643 15.79569336 12.77733643 15.79569336 13 17 C13.8470752 16.97905273 14.69415039 16.95810547 15.56689453 16.93652344 C18.73140393 16.86805945 21.89553391 16.81806013 25.06054688 16.78027344 C26.42623368 16.76024681 27.79183569 16.73301668 29.15722656 16.69824219 C31.12787102 16.64933568 33.09915983 16.62908653 35.0703125 16.609375 C36.84559326 16.5779541 36.84559326 16.5779541 38.65673828 16.54589844 C42.69495048 17.09439228 44.84089889 18.476239 48 21 C49.66426454 24.32852908 49.38357035 27.65750376 48.375 31.1875 C46.33410056 33.87777653 44.18489033 35.07524826 41 36 C36.5355168 36.3667653 32.10060378 36.28205501 27.625 36.1875 C25.80548828 36.16719727 25.80548828 36.16719727 23.94921875 36.14648438 C20.96568794 36.11124582 17.98307542 36.06197525 15 36 C14.67 36.66 14.34 37.32 14 38 C7.33946708 47.17970297 0.59260619 54.76283038 -11 57 C-19.04026751 57.99546169 -26.60916054 56.01171331 -33.30078125 51.421875 C-37.67041305 47.76817157 -40.89240023 43.75279964 -44 39 C-44.66 38.01 -45.32 37.02 -46 36 C-47.89744155 35.56350882 -47.89744155 35.56350882 -50.1104126 35.65942383 C-50.97114883 35.65963531 -51.83188507 35.6598468 -52.71870422 35.6600647 C-53.66521347 35.67556366 -54.61172272 35.69106262 -55.58691406 35.70703125 C-56.58218613 35.71141205 -57.57745819 35.71579285 -58.60289001 35.7203064 C-60.76972133 35.73174493 -62.93652435 35.75011623 -65.1032486 35.77450562 C-68.53281752 35.81269143 -71.96203962 35.83231659 -75.39178467 35.84692383 C-83.91393847 35.88711209 -92.43576483 35.9595822 -100.95770264 36.03112793 C-108.14973846 36.09031968 -115.34165069 36.13725158 -122.53386688 36.16781616 C-125.9119827 36.18726315 -129.28959257 36.22479451 -132.6675415 36.26293945 C-134.74352579 36.27384014 -136.81951474 36.28389494 -138.89550781 36.29296875 C-139.83392014 36.30846771 -140.77233246 36.32396667 -141.73918152 36.3399353 C-146.92365341 36.34119267 -150.5163138 35.91367686 -155 33 C-156.78279682 30.64994965 -157.00113938 28.99234991 -157.4375 26.0625 C-156.85131947 21.9592363 -155.12521724 20.6043477 -152 18 C-149.669801 16.8349005 -148.33000001 16.87667849 -145.73532104 16.87974548 C-144.84067139 16.87837082 -143.94602173 16.87699615 -143.02426147 16.87557983 C-142.04027374 16.87917511 -141.05628601 16.88277039 -140.04248047 16.88647461 C-139.00830994 16.88632858 -137.9741394 16.88618256 -136.90863037 16.8860321 C-133.47812834 16.88673076 -130.04768009 16.89452099 -126.6171875 16.90234375 C-124.24350006 16.9042081 -121.86981223 16.90563192 -119.49612427 16.90663147 C-113.23910465 16.91045534 -106.98210813 16.92028453 -100.72509766 16.93133545 C-94.3440787 16.94155236 -87.96305602 16.94612969 -81.58203125 16.95117188 C-69.05467763 16.9619069 -56.52734004 16.97879039 -44 17 C-43.86134521 16.22132568 -43.72269043 15.44265137 -43.57983398 14.64038086 C-42.33020442 8.94996247 -38.0418743 4.50635205 -33.453125 1.12109375 C-22.86221973 -5.38071939 -10.9798742 -6.58792452 0 0 Z M-25.8125 18.6875 C-27.5301405 22.03237887 -28.1147158 25.27890621 -28 29 C-26.7996613 32.53433061 -25.66380195 34.41429239 -22.875 36.875 C-17.82982174 38.84920019 -13.05385737 38.87398186 -8.0625 36.75 C-5.23899542 34.35429915 -4.17754848 32.26967806 -3.6640625 28.59765625 C-3.59931141 24.3953108 -3.59223539 21.72491486 -5.6875 18 C-8.82969857 15.28242286 -11.33597167 14.21333697 -15.4375 13.6875 C-19.61194457 14.19657861 -22.74460512 15.83118408 -25.8125 18.6875 Z ' fill='%23101123' transform='translate(182,59)' style='&%2310; fill: %23FF6D1F;&%2310;'/%3E%3Cpath d='M0 0 C34.65 0 69.3 0 105 0 C105 0.33 105 0.66 105 1 C70.35 1.33 35.7 1.66 0 2 C0 1.34 0 0.68 0 0 Z ' fill='%23111123' transform='translate(119,181)'/%3E%3Cpath d='M0 0 C0.495 0.99 0.495 0.99 1 2 C-33.65 2 -68.3 2 -104 2 C-104 1.67 -104 1.34 -104 1 C-52.52 0.505 -52.52 0.505 0 0 Z ' fill='%23111123' transform='translate(136,73)'/%3E%3Cpath d='M0 0 C9.24 0 18.48 0 28 0 C28 0.33 28 0.66 28 1 C18.76 1 9.52 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23111123' transform='translate(32,181)'/%3E%3Cpath d='M0 0 C9.24 0 18.48 0 28 0 C28 0.33 28 0.66 28 1 C18.76 1 9.52 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23111123' transform='translate(196,74)'/%3E%3Cpath d='M0 0 C3.63 0 7.26 0 11 0 C11 0.33 11 0.66 11 1 C7.37 1 3.74 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(84,202)'/%3E%3Cpath d='M0 0 C3.63 0 7.26 0 11 0 C11 0.33 11 0.66 11 1 C7.37 1 3.74 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(161,53)'/%3E%3Cpath d='M0 0 C2.31 0 4.62 0 7 0 C7 0.33 7 0.66 7 1 C4.69 1 2.38 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(86,138)'/%3E%3Cpath d='M0 0 C2.31 0 4.62 0 7 0 C7 0.33 7 0.66 7 1 C4.69 1 2.38 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(163,117)'/%3E%3Cpath d='M0 0 C1.65 0 3.3 0 5 0 C5 0.33 5 0.66 5 1 C3.35 1 1.7 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(87,181)'/%3E%3Cpath d='M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z ' fill='%23101123' transform='translate(23,168)'/%3E%3Cpath d='M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z ' fill='%23101123' transform='translate(232,168)'/%3E%3Cpath d='M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z ' fill='%23101123' transform='translate(23,83)'/%3E%3Cpath d='M0 0 C0.33 0 0.66 0 1 0 C1 1.65 1 3.3 1 5 C0.67 5 0.34 5 0 5 C0 3.35 0 1.7 0 0 Z ' fill='%23101223' transform='translate(232,83)'/%3E%3Cpath d='M0 0 C1.65 0 3.3 0 5 0 C5 0.33 5 0.66 5 1 C3.35 1 1.7 1 0 1 C0 0.67 0 0.34 0 0 Z ' fill='%23101123' transform='translate(164,74)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(96,201)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(80,201)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C0.66 0 1.32 0 2 0 C1.67 0.66 1.34 1.32 1 2 C0.67 1.34 0.34 0.68 0 0 Z ' fill='%23101123' transform='translate(96,162)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(223,160)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(91,160)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(85,160)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(30,160)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(95,139)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(81,139)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(172,116)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23111223' transform='translate(158,116)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(223,95)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23111123' transform='translate(168,95)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(162,95)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101223' transform='translate(30,95)'/%3E%3Cpath d='M0 0 C0.66 0.66 1.32 1.32 2 2 C1.34 2 0.68 2 0 2 C0 1.34 0 0.68 0 0 Z ' fill='%23101223' transform='translate(158,92)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C3 1 3 1 3 1 Z ' fill='%23101123' transform='translate(173,54)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(100,200)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(77,200)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(102,199)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111223' transform='translate(75,199)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(104,198)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(107,196)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(69,195)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111124' transform='translate(93,180)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(84,180)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(95,179)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(82,179)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(109,146)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(105,143)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(74,142)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111223' transform='translate(101,141)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(76,141)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111224' transform='translate(99,140)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(78,140)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(176,115)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(155,115)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(178,114)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(153,114)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101224' transform='translate(180,113)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111124' transform='translate(151,113)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(149,112)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(145,109)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(172,76)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(159,76)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(170,75)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(161,75)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(185,60)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(147,59)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(150,57)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(179,56)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101123' transform='translate(152,56)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23111123' transform='translate(177,55)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101223' transform='translate(154,55)'/%3E%3Cpath d='M0 0 C2 1 2 1 2 1 Z ' fill='%23101124' transform='translate(157,54)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101122' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101224' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23111223' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101123' transform='translate(0,0)'/%3E%3Cpath d='' fill='%23101124' transform='translate(0,0)'/%3E%3C/svg%3E");
+}
+
+.wz-filters-list-top-wrapper .wizzy-filters-desktop-entry.active .wiz-filter:after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='svg-icon' style='width: 1em;height: 1em;vertical-align: middle;fill: %23FF6D1F;overflow: hidden;' viewBox='0 0 1024 1024' version='1.1'%3E%3Cpath d='M755.342 433.89L537.778 671.8a34.238 34.238 0 0 1-25.718 11.637 34.238 34.238 0 0 1-25.72-11.637L268.777 433.89c-10.621-11.218-13.903-27.568-8.414-42.009s18.737-24.525 34.133-25.897h434.949c15.455 1.313 28.761 11.337 34.251 25.838 5.55 14.5 2.268 30.79-8.354 42.068z' style='&%2310; fill: %23FF6D1F;&%2310;'/%3E%3C/svg%3E");
+}
+
+.wz-mobile-searchbox .wz-search-bar svg.wz-autocomplete-cross-icon {
+    left: auto;
+    cursor: pointer;
+    position: absolute;
+    right: 12px;
+    top: 10px;
+    height: 18px;
+    width: 18px;
+    /* display: block !important; */
+}
+
+.wz-filters-list-top-wrapper .wizzy-search-summary-container {
+    display: none;
+}
+
+.wizzy-search-wrapper .wizzy-search-filters-left .wizzy-filters-facet-block .toggle-button {
+    font-size: 12px;
+    font-weight: 500;
+    color: #ff6d1f;
+    font-family: "Rubik";
+    margin-top: 2px;
+    border-style: unset;
+    background: white;
+    cursor: pointer;
+}
+
+.wizzy-search-wrapper .wizzy-search-filters-left .wizzy-filters-facet-block .toggle-button:after {
+    content: "";
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800px' height='800px' viewBox='0 0 24 24' fill='none'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M12.7071 14.7071C12.3166 15.0976 11.6834 15.0976 11.2929 14.7071L6.29289 9.70711C5.90237 9.31658 5.90237 8.68342 6.29289 8.29289C6.68342 7.90237 7.31658 7.90237 7.70711 8.29289L12 12.5858L16.2929 8.29289C16.6834 7.90237 17.3166 7.90237 17.7071 8.29289C18.0976 8.68342 18.0976 9.31658 17.7071 9.70711L12.7071 14.7071Z' fill='%23000000' style='&%2310; fill: %23FF6D1F;&%2310;'/%3E%3C/svg%3E");
+    position: relative;
+    top: 6px;
+    left: 2px;
+    background-size: contain;
+}
+
+.wizzy-search-wrapper .wizzy-search-filters-left .wizzy-filters-facet-block .toggle-button.active:after {
+    transform: rotate(180deg);
+}
+
+.wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .toggle-button {
+    display: none !important;
+}
+
+.wizzy-autocomplete-custom-suggestion {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 8px 15px;
+    /* border: 1px solid #ccc; */
+    max-height: 400px;
+    order: 2;
+    /* overflow-y: auto; */
+}
+
+.wizzy-autocomplete-custom-suggestion .suggestion-item {
+    display: flex;
+    align-items: center;
+    /* border-bottom: 1px solid #eee; */
+    padding: 0;
+}
+
+.wizzy-autocomplete-custom-suggestion .suggestion-link {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #333;
+    transition: transform 0.2s ease;
+    width: 100%;
+}
+
+.wizzy-autocomplete-custom-suggestion .suggestion-link:hover {
+    /* transform: scale(1.05); */
+}
+
+.wizzy-autocomplete-custom-suggestion .suggestion-image {
+    width: 24px;
+    height: 24px;
+    object-fit: cover;
+    margin-right: 10px;
+    border-radius: 5px;
+}
+
+.wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products {
+    padding-bottom: 0px;
+}
+
+.wizzy-autocomplete-custom-suggestion .suggestion-title {
+    font-size: 15px;
+    color: #0f0f0f;
+}
+
+.wizzy-autocomplete-custom-suggestion .suggestion-title-tag {
+    font-size: 10px;
+    color: #979797;
+    font-weight: 400;
+    margin-left: auto;
+}
+
+.autocomplete-item-abc {
+    margin: 0px;
+    padding: 0px;
+}
+
+.autocomplete-item-abc .autocomplete-link-abc {
+    display: flex;
+    padding: 7px 15px;
+    color: #343434;
+    text-decoration: none;
+    font-weight: 700;
+    position: relative;
+    font-size: 15px;
+}
+
+.autocomplete-item-abc .autocomplete-text-wrapper {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 50px;
+    height: 50px;
+    padding: 8px;
+    background: url("data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CgogPGc+CiAgPHRpdGxlPmJhY2tncm91bmQ8L3RpdGxlPgogIDxyZWN0IGZpbGw9Im5vbmUiIGlkPSJjYW52YXNfYmFja2dyb3VuZCIgaGVpZ2h0PSI0MDIiIHdpZHRoPSI1ODIiIHk9Ii0xIiB4PSItMSIvPgogPC9nPgogPGc+CiAgPHRpdGxlPkxheWVyIDE8L3RpdGxlPgogIDxwYXRoIGlkPSJzdmdfMyIgZD0ibTE2LjYzMSwxOS4wMTVsMS4zODQsLTEuNDVsLTkuNTUsLTkuNjJsNi41OSwwbDAsLTJsLTEwLDBsMCwxMGwyLDBsMCwtNi41OWw5LjU3Niw5LjY2eiIgZmlsbC1ydWxlPSJub256ZXJvIiBmaWxsPSIjOTc5Nzk3Ii8+CiA8L2c+Cjwvc3ZnPg==") center no-repeat;
+    box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+
+    .wizzy-search-empty-results-wrapper.mobileTapped,
+    .wizzy-search-wrapper.mobileTapped {
+        z-index: 2;
+        top: auto;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-wrapper .wizzy-search-results-container .wizzy-search-results .wizzy-search-results-list .wizzy-result-product {
+        border-right: 0;
+        border-left: 0;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-summary-container {
+        position: relative;
+    }
+
+    .wizzy-search-summary-wrapper .wizzy-search-summary-container .wizzy-summary-head {
+        /* position: absolute;
+        top: 0px;
+        width: calc(20% - 15px); */
+    }
+
+    .wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item .wizzy-facet-list-item-label .facet-item-label-value {
+        color: #000;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1;
+        word-break: break-word;
+    }
+
+    .wizzy-result-product .hw_product_review p {
+        line-height: 1.6;
+        font-size: 14px;
+        padding: 1px 8px 0 24px;
+        border-radius: 6px;
+    }
+
+    .wizzy-result-product .hw_proddesc {
+        padding-top: 0;
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        justify-content: space-between;
+        margin-top: 12px;
+    }
+
+    .wizzy-result-product .hw_fullprice .hw_productPrice {
+        color: #424242;
+        font-size: 18px;
+        margin-right: 4px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 124.9%;
+        letter-spacing: -0.6px !important;
+    }
+
+    .wizzy-result-product .hw_fullprice .hw_compare_price {
+        color: #667085;
+        font-size: 14px;
+        letter-spacing: -0.5px !important;
+        font-style: normal;
+        font-weight: 400;
+        margin-right: 0;
+    }
+}
+
+.wizzy-search-wrapper .plp_left_side .wizzy-filters-facet-block[data-key="product_sub_category_custom"] .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item .wizzy-facet-item-swatch.facet-visual-swatch {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: unset;
+}
+
+.wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item .wizzy-facet-list-item-label {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: flex-start;
+}
+
+.wizzy-search-wrapper .wz-filters-list-top-wrapper .wz-filter-custom .swiper-slide.facet-slide .wizzy-facet-list-item {
+    border-radius: 8px;
+    /* border: 1px solid #E7E7E7;
+    background: #FFF; */
+    padding: 4px 8px;
+    justify-content: center;
+    font-size: 16px;
+    color: #0f0f0f;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-sizing: border-box;
+    font-family: "Rubik";
+    padding-left: 34px !important;
+    background-position: 8px !important;
+    background-repeat: no-repeat !important;
+    background-size: 18px !important;
+}
+
+.wizzy-search-wrapper .wz-filters-list-top-wrapper .wz-filter-custom .swiper-slide.facet-slide .wizzy-facet-list-item[data-key="_attributes_product_featured_filters_custom_Bestseller"] {
+    background-image: url(/cdn/shop/files/badge.svg?v=1765372927) !important;
+}
+
+.wizzy-search-wrapper .wz-filters-list-top-wrapper .wz-filter-custom .swiper-slide.facet-slide .wizzy-facet-list-item[data-key="_attributes_product_featured_filters_custom_New_Arrival"] {
+    background-image: url(/cdn/shop/files/Group_8.svg?v=1765372928) !important;
+}
+
+.wizzy-search-wrapper .wz-filters-list-top-wrapper .wz-filter-custom .swiper-slide.facet-slide .wizzy-facet-list-item[data-key="_attributes_product_featured_filters_custom_HUFT_Choice"] {
+    background-image: url(/cdn/shop/files/Huft_Choice-v2.svg?v=1765524650) !important;
+}
+
+/*search page - starts here */
+.wizzy-result-product .hw_product_brand a {
+    margin: 0;
+    overflow: hidden;
+    color: #2b3990;
+    text-overflow: ellipsis;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.4;
+    letter-spacing: 0.16px;
+}
+
+.wizzy-result-product .hw_protitle p {
+    color: #151515;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.4;
+    letter-spacing: 0.16px;
+    margin: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.wizzy-result-product .hw_mobile_vrts_count {
+    color: #0f0f0f;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: normal;
+    display: none;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+}
+
+.wizzy-result-product .hw_mobile_vrts_count a {
+    text-decoration: none;
+    color: #0f0f0f;
+    letter-spacing: -0.5px !important;
+}
+
+.wizzy-result-product .hw_mobile_vrts_count span {
+    border-radius: 4px;
+    background: #f5f7f8;
+    padding: 4px;
+    color: #0f0f0f;
+    font-size: 13px;
+    display: inline-block;
+    letter-spacing: -0.5px !important;
+}
+
+.wizzy-result-product .CLS_max-discount {
+    color: #008b44;
+    font-family: Rubik;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.5px !important;
+    line-height: 14px;
+    display: none;
+    margin-top: 4px;
+    background-image: url(/cdn/shop/files/viewoffer_arrow.svg?v=1767866299);
+    background-repeat: no-repeat;
+    background-position: right center;
+    padding-right: 10px;
+}
+
+/*search page - ends here */
+
+.wizzy-result-product .CL_deliveryInfo span {
+    border-radius: 16px;
+    background: linear-gradient(89deg, #f5f7f8 15.48%, #fff 42.22%);
+    display: flex;
+    width: 100%;
+    padding: 2px 4px;
+    color: #667085;
+    font-family: Rubik;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 19.5px;
+    margin-top: 4px;
+    gap: 2px;
+    align-items: center;
+}
+
+.wizzy-result-product .CL_deliveryInfo span img {
+    width: 22px;
+}
+
+@media (max-width: 767px) {
+    .wizzy-result-product .CL_deliveryInfo span {
+        font-size: 14px;
+        line-height: normal;
+        margin-top: 8px;
+    }
+
+    .wizzy-result-product .view-details-btn {
+        font-weight: 600;
+        font-size: 14px;
+        font-family: Rubik;
+    }
+
+    .wizzy-result-product .hw_fullprice {
+        width: auto;
+        height: auto;
+        gap: 1px;
+    }
+
+    .wizzy-result-product .CLS_NewATCWidget .persolised_btn {
+        display: none;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products .autocomplete-top-products-view-more .wizzy-autocomplete-top-products-view-more {
+        margin-bottom: 0;
+    }
+
+    .wz-filters-list-top-wrapper .plp_left_side.mobile {
+        position: initial;
+        width: 100%;
+        padding-right: 0;
+        border-right: none;
+        height: auto;
+        overflow-y: hidden;
+        /* padding-bottom: 8px; */
+        /* border-bottom: 1px solid #e7e7e7; */
+        margin-top: 4px;
+    }
+
+    /*search page - starts here*/
+    .wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item .wizzy-facet-list-item-label {
+        height: auto;
+        padding: 0;
+        gap: 8px;
+        flex-wrap: wrap;
+        align-items: center;
+        text-align: center;
+        justify-content: center;
+        border: unset;
+        margin-bottom: 0;
+    }
+
+    .wizzy-search-wrapper.has-left-facets .wizzy-search-results-wrapper .wizzy-search-results-container .wizzy-search-results {
+        padding: 0 !important;
+        margin-top: 0;
+        /* border-top: 1px solid #e7e7e7; */
+    }
+
+    .wizzy-search-wrapper .plp_left_side .wizzy-filters-facet-block[data-key="product_sub_category_custom"] .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item .wizzy-facet-item-swatch.facet-visual-swatch {
+        width: 64px;
+        height: 64px;
+    }
+
+    .wizzy-search-wrapper .plp_left_side .wizzy-filters-facet-block[data-key="product_sub_category_custom"] .wizzy-facet-body .wizzy-facet-list.active .wizzy-facet-list-item .wizzy-facet-item-swatch.facet-visual-swatch {
+        border: 1px solid #ff6d1f;
+        border-radius: 100%;
+        box-shadow: 0 1px 2px 1px #ff6d1f26;
+    }
+
+    .wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item .wizzy-facet-list-item-label .facet-item-label-value {
+        font-size: 12px;
+        color: #000;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1;
+        word-break: break-word;
+        white-space: normal;
+    }
+
+    .wz-filters-list-top-wrapper .plp_left_side.mobile .wizzy-filters-facet-block .wizzy-facet-body .wizzy-facet-list {
+        flex-direction: row;
+    }
+
+    .wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item.active {
+        order: -1;
+    }
+
+    .wizzy-result-product .hw_prod_inner .hw_product_review_list p {
+        margin: 0 0 8px;
+        color: #151515;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 10px;
+        letter-spacing: 0.15px;
+        background-image: url(https://headsupfortails.com/cdn/shop/files/review_star.svg?v=1728554901);
+        background-size: 10px;
+        background-color: #fff;
+        background-repeat: no-repeat;
+        background-position: 4px;
+        border-radius: 16px;
+        background-color: #f5f7f8;
+        width: auto;
+        display: inline-block;
+        padding: 4px 4px 4px 16px;
+        align-items: center;
+    }
+
+    .wizzy-result-product .hw_product_brand a {
+        font-size: 13px;
+        line-height: 13px;
+        font-weight: 400;
+    }
+
+    .wizzy-result-product .hw_protitle p {
+        font-size: 14px;
+        line-height: 18px;
+        font-weight: 500;
+        margin-bottom: 8px;
+    }
+
+    .wizzy-result-product .hw_mobile_vrts_count {
+        display: block;
+    }
+
+    .wizzy-search-results-list .wizzy-result-product .PR_sale_bades {
+        top: 4px;
+        left: 4px;
+        font-size: 12px;
+        line-height: 12px;
+    }
+
+    .wizzy-result-product .CLS_max-discount {
+        display: inline-block;
+    }
+
+    .wizzy-result-product .hw_card_btnprice {
+        padding-bottom: 0;
+        min-height: auto;
+        padding-top: 0;
+        border-top: none;
+        height: auto;
+    }
+
+    .wizzy-result-product .hw_fullprice .hw_productPrice {
+        font-size: 16px;
+        color: #0f0f0f;
+        margin-right: 2px;
+        line-height: 20px;
+        font-weight: 500;
+    }
+
+    .wizzy-result-product .hw_fullprice .hw_compare_price {
+        font-size: 13px;
+        font-weight: 300;
+        margin-right: 0;
+        color: #667085;
+    }
+
+    .wizzy-search-results-list .wizzy-result-product .hw_fullprice span.hw_offs {
+        font-size: 13px;
+    }
+
+    .wizzy-result-product .CL_deliveryInfo {
+        position: static;
+        bottom: auto;
+    }
+
+    .wizzy-search-wrapper .plp_left_side .wizzy-filters-facet-block[data-key="product_sub_category_custom"] .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item.active .wizzy-facet-item-swatch.facet-visual-swatch {
+        border: 1px solid #ff6d1f;
+        border-radius: 100%;
+        box-shadow: 0 1px 2px 1px #ff6d1f26;
+    }
+
+    .wizzy-search-wrapper .plp_left_side .wizzy-filters-facet-block[data-key="product_sub_category_custom"] .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item.active .wizzy-facet-item-swatch.facet-visual-swatch::after {
+        content: url("/cdn/shop/files/Group_1410090653.svg?v=1765793945");
+        border-radius: 100%;
+        box-shadow: 0 1px 2px 1px #ff6d1f26;
+        display: block !important;
+        position: absolute;
+        width: 14px !important;
+        height: 14px !important;
+        border: none !important;
+        top: 0;
+        right: 7px;
+    }
+
+    .wizzy-search-wrapper .plp_left_side .wizzy-filters-facet-block[data-key="product_sub_category_custom"] .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item.active .facet-item-label-value {
+        color: #ff6d1f;
+        font-weight: 500;
+    }
+
+    .plp_left_side.mobile .wizzy-facet-list-item.active .wizzy-facet-list-item-label {
+        border: none;
+        color: #000;
+        border-color: none;
+        background: none !important;
+    }
+
+    .plp_left_side.mobile .wizzy-facet-list-item.active .wizzy-facet-list-item-label:after {
+        content: "";
+        background-image: none;
+        width: 0;
+        height: 0;
+        margin-top: 0;
+    }
+
+    .plp_left_side.mobile .wizzy-facet-list-item.active {
+        background: none !important;
+    }
+
+    .wizzy-search-wrapper .wz-filters-list-top-wrapper .wz-filter-custom .swiper-slide.facet-slide .wizzy-facet-list-item {
+        padding: 4px 10px;
+        font-size: 14px;
+        height: 36px;
+        font-weight: 400;
+        margin-bottom: 0px;
+        border-radius: 8px;
+        border: 0.8px solid #e7e7e7;
+        box-shadow: 0 1px 4px 2px rgba(15, 15, 15, 0.04);
+    }
+
+    .wz-filters-list-top-wrapper .wizzy-filters-desktop-entry {
+        padding: 4px 10px;
+        font-size: 14px;
+        height: 36px;
+        font-weight: 400;
+        margin-bottom: 0px;
+        border-radius: 8px;
+        border: 0.8px solid #e7e7e7;
+        box-shadow: 0 1px 4px 2px rgba(15, 15, 15, 0.04);
+    }
+
+    .wz-filters-list-top-wrapper .wizzy-filters-desktop-entry.sort {
+        height: 36px;
+    }
+
+    .wz-filters-list-top-wrapper .wizzy-search-filters-drawer-button.filter-btn.swiper-slide {
+        margin-right: 4px !important;
+    }
+
+    /*search page - ends here*/
+}
+
+/*404 page - starts here*/
+.wizzy-search-empty-results-wrapper {
+    margin-top: 50px !important;
+}
+
+.wizzy-search-empty-results-wrapper .wizzy-empty-results-icon {
+    display: block;
+    text-align: center;
+    font-size: 50px;
+    background-image: url("https://headsupfortails.com/cdn/shop/t/901/assets/st-no-result-image.png");
+    background-position-y: center;
+    width: 500px;
+    height: 300px;
+    background-size: 100%;
+    margin: 0 auto;
+    background-repeat: no-repeat;
+}
+
+.wizzy-search-empty-results-wrapper .wizzy-empty-results-content h2 {
+    font-size: calc(var(--font-heading-scale) * 1.8rem);
+    margin: 18px 0;
+}
+
+.wizzy-search-empty-results-wrapper .wizzy-search-wrapper .wizzy-empty-results-title {
+    width: 100%;
+    margin: 30px;
+    font-size: 25px;
+    font-weight: 500;
+    color: #000;
+    border: none;
+    padding: 0;
+    text-align: center;
+}
+
+.wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-results {
+    padding-top: 0;
+}
+
+/* @media only screen and (max-width: 768px) { */
+@media only screen and (max-width: 767px) {
+    .wizzy-search-empty-results-wrapper .wizzy-empty-results-icon {
+        width: 320px;
+        height: 200px;
+    }
+
+    .wizzy-search-empty-results-wrapper .wizzy-empty-results-content .search-pform {
+        padding: 0 10px;
+    }
+
+    .wizzy-search-empty-results-wrapper .wizzy-search-wrapper .wizzy-empty-results-title {
+        margin: 0 0 15px !important;
+        font-size: 16px !important;
+        padding: 0 10px;
+    }
+
+    .wizzy-search-empty-results-wrapper .wizzy-search-wrapper .wizzy-search-results .wizzy-empty-results-title {
+        margin: 0 0 15px !important;
+        font-size: 16px !important;
+        padding: 0 10px;
+    }
+
+    .wizzy-search-empty-results-wrapper {
+        padding: 0;
+    }
+
+    .wizzy-search-empty-results-wrapper .wizzy-search-wrapper {
+        padding-top: 0;
+    }
+}
+
+/*404 page - ends here*/
+/* Responsive Styles */
+
+@media screen and (max-width: 1024px) {
+    .wizzy-autocomplete-banner .wizzy-banner-item {
+        width: calc(40% - 6px);
+        min-width: calc(40% - 6px);
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 12px;
+        row-gap: 0;
+    }
+
+    
+
+    .wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-results .wizzy-search-results-list .wizzy-result-product {
+        width: calc(33.33% - 9px);
+        max-width: calc(33.33% - 9px);
+    }
+    .wizzy-search-form-wrapper.mobileTapped .wizzy-search-back .wizzy-icon {
+        background: none;
+    }
+}
+
+@media screen and (min-width: 1025px) {
+    .wz-home-page .wizzy-autocomplete-wrapper {
+        top: 106.797px !important;
+        left: 140px !important;
+    }
+
+    .wizzy-autocomplete-wrapper {
+        border: 0.0625rem solid #a3a3a3 !important;
+        position: fixed !important;
+        /* max-height: 544px;
+        overflow-x: hidden !important; */
+    }
+
+    .wizzy-autocomplete-wrapper {
+        width: 500px !important;
+        border: 0.8px solid #e7e7e7 !important;
+        /* border-radius: 20px !important; */
+        /* padding: 0 16px; */
+        top: 106.797px !important;
+        left: 140px !important;
+        border-radius: 20px !important;
+        /* clip-path: inset(0 round 2.25rem); */
+    }
+
+    .wizzy-autocomplete-wrapper .wz-autocomplete-sugegstions-products-wrapper {
+        clip-path: inset(0 round 2.25rem);
+        max-height: 544px;
+        overflow-x: hidden !important;
+        padding: 0 16px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1180px) {
+    .wizzy-search-wrapper {
+        padding: 0 12px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products p.top-products-title {
+        padding-left: 0;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item {
+        width: 100%;
+        max-width: 100%;
+        padding: 10px 0;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products .autocomplete-top-products-view-more .wizzy-autocomplete-top-products-view-more{
+        margin-left: 0;
+        justify-content: left;
+    }
+
+    .wizzy-autocomplete-wrapper {
+        box-shadow: none;
+        flex-direction: column;
+        position: fixed;
+        z-index: 100002;
+        max-height: calc(100% - 53px);
+        overflow: auto;
+        border-radius: 0;
+        min-height: auto;
+        left: 0 !important;
+        width: 100% !important;
+        margin-top: 10px;
+    }
+
+    .wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item {
+        height: 50px;
+        padding: 6px 6px 6px 10px;
+        gap: 12px;
+    }
+
+    .wz-filters-list-top-wrapper.fixedplp_top_rsidebar .plp_top_rsidebar {
+        width: calc(75% - 10px);
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-container .wizzy-search-results .wizzy-search-results-list .wizzy-result-product {
+        border: 0;
+    }
+
+    .wizzy-search-results-wrapper .plp_left_side.desktop {
+        display: block;
+        top: 150px;
+        width: 25%;
+    }
+
+    .wizzy-search-results-rendered .mob_top_search.wz-search {
+        display: flex !important;
+    }
+
+    .wizzy-search-results-rendered .mob_top_search {
+        display: none;
+    }
+
+    .wz-filters-list-top-wrapper.fixedplp_top_rsidebar {
+        top: 50px;
+    }
+
+    .wz-filters-list-top-wrapper.fixedplp_top_rsidebar.filter_menu_top {
+        top: 50px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_protitle p {
+        font-size: 14px;
+    }
+
+    .wizzy-autocomplete-wrapper .wizzy-autocomplete-top-products ul.autocomplete-top-products li.grid__item .hw_product_brand a {
+        font-size: 14px;
+    }
+
+    .wizzy-search-wrapper .plp_left_side .wizzy-filters-facet-block[data-key="product_sub_category_custom"] .wizzy-facet-body .wizzy-facet-list .wizzy-facet-list-item .wizzy-facet-item-swatch.facet-visual-swatch {
+        width: 32px;
+        height: 32px;
+        margin-right: 0px;
+        margin-bottom: 0px;
+    }
+
+    .wizzy-search-results-wrapper .plp_sidebar_inner .wizzy-filters-facet-block .wizzy-facet-list-item .wizzy-facet-list-item-label .facet-item-label-value {
+        font-size: 12px;
+        line-height: 1;
+        word-break: break-word;
+        white-space: normal;
+    }
+
+    .wizzy-result-product .hw_product_brand a,
+    .wizzy-result-product .hw_protitle p {
+        font-size: 12px;
+    }
+
+    .wizzy-search-wrapper .wizzy-search-results-wrapper {
+        gap: 16px;
+    }
+
+    #searchPageHeader .wz-mobile-searchbox.wz-hidden-desktop,
+    #searchPageHeader {
+        display: block !important;
+    }
+
+    .wz-filters-list-top-wrapper .filter-btn .wizzy-filters-desktop-entry {
+        font-size: 12px;
+        padding-left: 24px !important;
+        background-size: 12px !important;
+    }
+
+    .wizzy-common-select-container .wizzy-common-select-selector{
+        font-size: 12px;
+        padding-left: 24px !important;
+        background-size: 10px !important;
+    }
+
+    .wizzy-result-product .hw_product_review p{
+        font-size: 10px;
+    }
+
+    .wizzy-search-wrapper .wz-filters-list-top-wrapper .wz-filter-custom .swiper-slide.facet-slide .wizzy-facet-list-item{
+        font-size: 12px;
+    }
+
+    .wizzy-search-wrapper.has-filters-button-at-top .wizzy-search-summary-wrapper{
+        padding: 0;
+    }
+}
